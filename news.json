@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-11",
-  "lastUpdated": "2026-12-11T09:57:21.784Z",
+  "date": "2026-12-12",
+  "lastUpdated": "2026-12-12T04:59:06.019Z",
   "metadata": {
     "version": "3.0",
-    "executionTime": "30.1s",
+    "executionTime": "31.6s",
     "sourcesQueried": 42,
-    "sourcesSuccessful": 32,
-    "totalCandidates": 277,
-    "totalSelected": 272,
+    "sourcesSuccessful": 31,
+    "totalCandidates": 278,
+    "totalSelected": 269,
     "entriesByField": {
-      "health": 15,
-      "climate": 25,
+      "health": 16,
+      "climate": 24,
       "energy": 8,
       "technology": 66,
-      "education": 6,
+      "education": 5,
       "development": 61,
-      "peace": 23,
+      "peace": 21,
       "agriculture": 2,
       "space": 66
     },
@@ -33,16 +33,16 @@
         "changed": 0
       },
       "technology": {
-        "kept": 5,
-        "changed": 0
+        "kept": 10,
+        "changed": 3
       },
       "education": {
-        "kept": 1,
+        "kept": 0,
         "changed": 0
       },
       "development": {
-        "kept": 1,
-        "changed": 1
+        "kept": 0,
+        "changed": 0
       },
       "peace": {
         "kept": 0,
@@ -53,17 +53,25 @@
         "changed": 0
       },
       "space": {
-        "kept": 1,
+        "kept": 0,
         "changed": 0
       }
     },
     "qualityMetrics": {
-      "highScoreEntries": 54,
-      "topTierSources": 140,
+      "highScoreEntries": 60,
+      "topTierSources": 136,
       "highCredibilitySources": 238
     }
   },
   "entries": [
+    {
+      "title": "New Cancer Therapeutic System Detects and Kills Tumor Cells",
+      "description": "The two leading forms of cancer treatment, chemotherapy and drug-based targeted inhibitors, each have their own limitations. Chemotherapy kills both cancerous and healthy cells. Targeted inhibitors specifically target diseased cells, but they work slowly, giving cancer cells time to evolve to resist their effects.Now, researchers at Caltech have developed a new approach that overcomes both of these limitations. Their engineered protein circuits can sense RAS, the most commonly mutated gene associated with cancer, and quickly kill cells with RAS mutations. In mouse studies, the circuit, which c",
+      "link": "https://www.caltech.edu/about/news/new-cancer-therapeutic-system-detects-and-kills-tumor-cells",
+      "source": "Caltech",
+      "field": "health",
+      "date": "2026-12-11"
+    },
     {
       "title": "[Articles] Human papillomavirus (HPV) infection, vaccination, and cervical screening in Britain from 1999 to 2024: findings from the repeated cross-sectional National Surveys of Sexual Attitudes and Lifestyles (Natsal)",
       "description": "Britain's HPV vaccination programme has driven a dramatic decline in HPV-16/18 prevalence and WHO cervical cancer elimination targets might be achievable overall if this is sustained. However, women from minority ethnic groups, religious groups, and those not born in the UK are less likely to be vaccinated and screened while remaining at risk. It is crucial to improve the reach of prevention interventions to more equitably reduce cervical cancer morbidity and mortality.",
@@ -71,22 +79,6 @@
       "source": "The Lancet",
       "field": "health",
       "date": "2026-11-24"
-    },
-    {
-      "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
-      "description": "Decades of progress against AIDS, one of the greatest public health achievements in history, could go into reverse as international HIV funding is cut and campaigns against human rights and gender equality gain ground, the UN agency devoted to ending the pandemic warned Tuesday in a new report.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168869",
-      "source": "UN News Health",
-      "field": "health",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "Namibia: integration helps protect over 500,000 children from measles, rubella and polio",
-      "description": "Windhoek, Namibia, 9 November 2026 – The Government of Namibia, through the Ministry of Health and Social Services (MoHSS), launched an integrated measles-rubella (MR) and inactivated polio vaccine (IPV) campaign to strengthen children’s protection against vaccine-preventable diseases and close immunity gaps. Reaching every child across all 14 regions Conducted from 9 to 18 November 2026 […]",
-      "link": "https://polioeradication.org/news/namibia-integration-helps-protect-600-000-children-from-measles-rubella-and-polio/",
-      "source": "Polio Eradication",
-      "field": "health",
-      "date": "2026-12-10"
     },
     {
       "title": "[Articles] Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry",
@@ -103,6 +95,22 @@
       "source": "The Lancet",
       "field": "health",
       "date": "2026-10-29"
+    },
+    {
+      "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
+      "description": "Decades of progress against AIDS, one of the greatest public health achievements in history, could go into reverse as international HIV funding is cut and campaigns against human rights and gender equality gain ground, the UN agency devoted to ending the pandemic warned Tuesday in a new report.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168869",
+      "source": "UN News Health",
+      "field": "health",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Namibia: integration helps protect over 500,000 children from measles, rubella and polio",
+      "description": "Windhoek, Namibia, 9 November 2026 – The Government of Namibia, through the Ministry of Health and Social Services (MoHSS), launched an integrated measles-rubella (MR) and inactivated polio vaccine (IPV) campaign to strengthen children’s protection against vaccine-preventable diseases and close immunity gaps. Reaching every child across all 14 regions Conducted from 9 to 18 November 2026 […]",
+      "link": "https://polioeradication.org/news/namibia-integration-helps-protect-600-000-children-from-measles-rubella-and-polio/",
+      "source": "Polio Eradication",
+      "field": "health",
+      "date": "2026-12-10"
     },
     {
       "title": "[The Lancet Commissions] A Lancet Commission on the Health and Poverty Alleviation Initiative in China",
@@ -137,6 +145,14 @@
       "date": "2026-12-08"
     },
     {
+      "title": "Remembering Elias Durry – A true polio eradicator",
+      "description": "It is with profound sadness that the Global Polio Eradication Initiative (GPEI) learned of the passing of Dr Elias Durry, a much-loved colleague, friend and veteran of the global effort to eradicate polio. Elias was the quintessential polio eradicator. A gifted epidemiologist, he devoted much of his professional life to protecting children in some of […]",
+      "link": "https://polioeradication.org/news/remembering-elias-durry-a-true-polio-eradicator/",
+      "source": "Polio Eradication",
+      "field": "health",
+      "date": "2026-12-04"
+    },
+    {
       "title": "WHO African Region introduces new digital system to help detect poliovirus faster",
       "description": "Brazzaville 19 November 2026 – The World Health Organization (WHO) Regional Office for Africa has introduced WebIFA (Web-based Information for Action), a new online system that helps laboratories share poliovirus test results faster, track the virus and support timely action to prevent its spread. Launched across the Region this month, WebIFA replaces the older EpiInfo […]",
       "link": "https://polioeradication.org/news/who-african-region-introduces-new-digital-system-to-help-detect-poliovirus-faster/",
@@ -157,14 +173,6 @@
       "description": "Glioblastoma, a common highly malignant brain cancer, is particularly tricky to treat: The tumors often advance quickly, invading brain tissue with tentacle-like growths that make them hard to fully remove, meaning recurrence is all too common, often occurring within months despite aggressive treatment.To gain a better understanding of how they grow and better track them during and after surgery, a Caltech-led team has developed two new methods to visualize glioblastomas using combinations of ultrasound, gas vesicles, and a material they call \"acoustic tumor paint.\"\"Glioblastomas are both toug",
       "link": "https://www.caltech.edu/about/news/illuminating-brain-tumors-using-acoustic-tools",
       "source": "Caltech",
-      "field": "health",
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Remembering Elias Durry – A true polio eradicator",
-      "description": "It is with profound sadness that the Global Polio Eradication Initiative (GPEI) learned of the passing of Dr Elias Durry, a much-loved colleague, friend and veteran of the global effort to eradicate polio. Elias was the quintessential polio eradicator. A gifted epidemiologist, he devoted much of his professional life to protecting children in some of […]",
-      "link": "https://polioeradication.org/news/remembering-elias-durry-a-true-polio-eradicator/",
-      "source": "Polio Eradication",
       "field": "health",
       "date": "2026-12-04"
     },
@@ -193,12 +201,28 @@
       "date": "2026-11-04"
     },
     {
+      "title": "Caltech Launches OCO Science Applications and Partnerships Center",
+      "description": "The Orbiting Carbon Observatory missions (OCO-2 and OCO-3) are the world's most accurate space-based missions for tracking carbon dioxide, identifying where carbon is being emitted and where land and oceans are partially absorbing it from the atmosphere. Caltech has now launched a new initiative, the OCO Science Applications and Partnerships Center, to develop publicly available tools to significantly advance our understanding of Earth's carbon cycle and facilitating data-driven decision making in areas ranging from forestry to agriculture to resilience planning.The data produced by the OCO mi",
+      "link": "https://www.caltech.edu/about/news/caltech-launches-oco-science-applications-and-partnerships-center",
+      "source": "Caltech",
+      "field": "climate",
+      "date": "2026-12-01"
+    },
+    {
       "title": "COP31: The push to protect warming oceans reaches the negotiating table",
       "description": "From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into action remains a challenge, with funding gaps persisting and ministers struggling to bridge divisions over fossil fuels and climate finance as negotiations enter their final days.",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168824",
       "source": "UN News Climate",
       "field": "climate",
       "date": "2026-11-17"
+    },
+    {
+      "title": "Nature is making a comeback – now restoration funding must quadruple",
+      "description": "From salmon spawning grounds in Canada to coral reefs in Indonesia, ecosystems around the world are being restored at an unprecedented rate.",
+      "link": "https://news.un.org/feed/view/en/story/2026/10/1168700",
+      "source": "UN News Climate",
+      "field": "climate",
+      "date": "2026-10-29"
     },
     {
       "title": "Troubled Waters: Lake Victoria Faces an Ecological Reckoning",
@@ -217,46 +241,6 @@
       "date": "2026-12-02"
     },
     {
-      "title": "NOAA, NASA release measurements of 2026 ozone hole",
-      "description": "NOAA, NASA release measurements of 2026 ozone hole While weather caused a greater loss of ozone this year, long-term recovery still on track November 4, 2026 NOAA Corps LT Michael Doneghey, the South Pole observatory station lead, holds a weather balloon while NOAA Station Technician Luke Longren carries a package containing an ozonesonde — an airborne instrument that measures ozone levels — just prior to launch on October 18, 2026. (Image credit: Tommy Jensen/Amentum. With permission.) Atypical weather conditions caused the Antarctic ozone hole to grow to an unusually large size in 2026, NOAA",
-      "link": "https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole",
-      "source": "NOAA",
-      "field": "climate",
-      "date": "2026-11-03"
-    },
-    {
-      "title": "FORCE BLUE Veterans conduct tour of duty in your national marine sanctuaries",
-      "description": "FORCE BLUE Veterans conduct tour of duty in your national marine sanctuaries In September 2024, a team of FORCE BLUE Special Operations veterans volunteered in NOAA's Thunder Bay National Marine Sanctuary to work on various scientific and educational initiatives aimed at conservation. (Image credit: With permission from FORCE BLUE) November 9, 2026 Our national marine sanctuaries have always relied on the energy and passion of volunteers. With the mission of healing veterans and healing the ocean, FORCE BLUE redeploys Special Operations veterans and military-trained combat divers to work along",
-      "link": "https://www.noaa.gov/stories/force-blue-veterans-conduct-tour-of-duty-in-your-national-marine-sanctuaries",
-      "source": "NOAA",
-      "field": "climate",
-      "date": "2026-10-28"
-    },
-    {
-      "title": "Caltech Launches OCO Science Applications and Partnerships Center",
-      "description": "The Orbiting Carbon Observatory missions (OCO-2 and OCO-3) are the world's most accurate space-based missions for tracking carbon dioxide, identifying where carbon is being emitted and where land and oceans are partially absorbing it from the atmosphere. Caltech has now launched a new initiative, the OCO Science Applications and Partnerships Center, to develop publicly available tools to significantly advance our understanding of Earth's carbon cycle and facilitating data-driven decision making in areas ranging from forestry to agriculture to resilience planning.The data produced by the OCO mi",
-      "link": "https://www.caltech.edu/about/news/caltech-launches-oco-science-applications-and-partnerships-center",
-      "source": "Caltech",
-      "field": "climate",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "AI gets climate science right – until users push back",
-      "description": "The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168817",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-11-16"
-    },
-    {
-      "title": "Nature is making a comeback – now restoration funding must quadruple",
-      "description": "From salmon spawning grounds in Canada to coral reefs in Indonesia, ecosystems around the world are being restored at an unprecedented rate.",
-      "link": "https://news.un.org/feed/view/en/story/2026/10/1168700",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-10-29"
-    },
-    {
       "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
       "description": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic November 24, 2026 A NOAA satellite view of the eye of Hurricane Isaias approaching the U.S. Gulf coast in daytime on October 9, 2026. (Image credit: NOAA Satellites) Download Image The 2026 hurricane season, which officially ends November 30, will be remembered as a year of contrasts between the Atlantic and Pacific, a classic indication of a hurricane season influenced by a very strong El Nino. Below normal activity across the Atlantic basin was offset by above-average activity in the Pacific, includi",
       "link": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
@@ -271,6 +255,22 @@
       "source": "NOAA",
       "field": "climate",
       "date": "2026-11-04"
+    },
+    {
+      "title": "NOAA, NASA release measurements of 2026 ozone hole",
+      "description": "NOAA, NASA release measurements of 2026 ozone hole While weather caused a greater loss of ozone this year, long-term recovery still on track November 4, 2026 NOAA Corps LT Michael Doneghey, the South Pole observatory station lead, holds a weather balloon while NOAA Station Technician Luke Longren carries a package containing an ozonesonde — an airborne instrument that measures ozone levels — just prior to launch on October 18, 2026. (Image credit: Tommy Jensen/Amentum. With permission.) Atypical weather conditions caused the Antarctic ozone hole to grow to an unusually large size in 2026, NOAA",
+      "link": "https://www.noaa.gov/news-release/noaa-nasa-release-measurements-of-2026-ozone-hole",
+      "source": "NOAA",
+      "field": "climate",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "AI gets climate science right – until users push back",
+      "description": "The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168817",
+      "source": "UN News Climate",
+      "field": "climate",
+      "date": "2026-11-16"
     },
     {
       "title": "COP31 opens in Antalya: Can climate promises finally deliver results?",
@@ -385,6 +385,14 @@
       "date": "2026-10-29"
     },
     {
+      "title": "A One-Page Concept Plan Sketched Out Nigeria’s Minigrid Boom",
+      "description": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation. ISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors. Two Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast. They have grown from receiving the organiz",
+      "link": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "source": "IEEE Spectrum",
+      "field": "energy",
+      "date": "2026-12-11"
+    },
+    {
       "title": "ADB Supports Palau’s Energy Security through Grid Services and Power Reliability Strengthening",
       "description": "ADB has approved a $10 million concessional loan to Palau to support more reliable operation of its power system with increased use of renewable energy.",
       "link": "https://www.adb.org/news/adb-supports-palau-energy-security-through-grid-services-and-power-reliability-strengthening",
@@ -441,20 +449,28 @@
       "date": "2026-11-25"
     },
     {
-      "title": "How Beta Technologies Is Clearing the Runway for Electric Flight",
-      "description": "In the cockpit of Beta Technologies’ Alia CX300, pilot Chris Caputo steers onto Runway 33 at Patrick Leahy Burlington International Airport in Vermont. Cleared for takeoff, he releases the brakes and nudges the throttle forward. At the back of the aircraft, the five-blade pusher propeller snaps awake, and the Alia bolts forward. There’s no shriek of a turbofan spooling up, no shudder of a piston engine, and no wait for thrust. Just the low hum of an electric motor and a shove of instant acceleration. Within a few seconds, we’re at 85 knots (almost 160 kilometers per hour), and Caputo rotates t",
-      "link": "https://spectrum.ieee.org/beta-technologies-electric-aircraft",
-      "source": "IEEE Spectrum",
-      "field": "energy",
-      "date": "2026-10-28"
-    },
-    {
-      "title": "Three From Caltech and JPL Named to National Academy of Inventors",
-      "description": "Two Caltech faculty members, Richard Flagan and Mikhail Shapiro, and JPL scientist Adrian Tang, have been named Fellows of the National Academy of Inventors (NAI). The NAI Fellows Program highlights academic inventors who have \"demonstrated a spirit of innovation in creating or facilitating outstanding inventions that have made a tangible impact on the quality of life, economic development, and the welfare of society,\" according to the academy's press release.Flagan, Caltech's Irma and Ross McCollum-William H. Corcoran Professor of Chemical Engineering and Environmental Science and Engineering",
-      "link": "https://www.caltech.edu/about/news/three-from-caltech-and-jpl-named-to-national-academy-of-inventors",
+      "title": "Rethinking How to Use AI Tools in Math",
+      "description": "In the midst of a controversy that is upending the math community, Caltech students brought 300 undergraduate and graduate students to campus to ask: How can we do math better in the age of AI?During a 40-hour event that took place November 13–15, dubbed the Mathathon, students, fueled by coffee and energy drinks, worked in teams to tackle not open problems in their field but old ones, some of which were solved decades ago. The goal, according to the Caltech student organizers, was to both heal a fractured community as well as find new ways to deepen human insight using AI technologies rather ",
+      "link": "https://www.caltech.edu/about/news/rethinking-how-to-use-ai-tools-in-math",
       "source": "Caltech",
       "field": "technology",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Humans Have Rights. Machines Do Not",
+      "description": "This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger ",
+      "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
+      "description": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair materials and help advance the development of next-generation microchips.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-11"
     },
     {
       "title": "Quantum computers made of superconducting qubits reach milestone",
@@ -465,20 +481,36 @@
       "date": "2026-12-04"
     },
     {
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-      "description": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
-      "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "source": "MIT News",
+      "title": "Transforming healthcare for Afghan immigrants",
+      "description": "Alum Nazineen Kandahari’s grassroots clinic is shaping national research — and supporting a new generation of healthcare providers The post Transforming healthcare for Afghan immigrants appeared first on Berkeley News.",
+      "link": "https://publichealth.berkeley.edu/articles/spotlight/alumni/transforming-healthcare-for-afghan-immigrants",
+      "source": "UC Berkeley",
       "field": "technology",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "description": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "title": "From Earth, a new view of the universe",
+      "description": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
+      "link": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
       "source": "MIT News",
       "field": "technology",
-      "date": "2026-12-09"
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Three faculty innovators elected fellows of the National Academy of Inventors",
+      "description": "A UC Berkeley bioengineer and two chemists were honored for exceptional achievements that \"will continue to influence science, technology and society for generations.\" The post Three faculty innovators elected fellows of the National Academy of Inventors appeared first on Berkeley News.",
+      "link": "https://chemistry.berkeley.edu/news/three-uc-berkeley-innovators-elected-national-academy-inventors",
+      "source": "UC Berkeley",
+      "field": "technology",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "description": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-11"
     },
     {
       "title": "The Download: An AI doomsday forecast and the end of gas stations",
@@ -487,22 +519,6 @@
       "source": "MIT Tech Review",
       "field": "technology",
       "date": "2026-12-10"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "The Ups and Downs of Robot Sounds",
-      "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always star",
-      "link": "https://spectrum.ieee.org/robot-sounds",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-12-05"
     },
     {
       "title": "This groundbreaking satellite aims to map the entire UV sky. Berkeley scientists are building it.",
@@ -529,28 +545,20 @@
       "date": "2026-11-13"
     },
     {
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "description": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
       "description": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions work together to trigger this remarkable transformation.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
       "source": "ScienceDaily Tech",
       "field": "technology",
       "date": "2026-12-05"
-    },
-    {
-      "title": "Time may be far stranger than we realize. Scientists have a way to test it",
-      "description": "Time may be far stranger than we realize, and scientists have proposed a way to detect clocks experiencing multiple flows of time simultaneously. Using atomic clocks with dramatically enhanced sensitivity, researchers hope to reveal a never-before-observed quantum effect that could transform our understanding of time and gravity.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261120075558.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-11-21"
-    },
-    {
-      "title": "New York City has a $300 million methane leak",
-      "description": "Inefficient boilers vent the planet-warming gas without properly burning it",
-      "link": "https://www.science.org/content/article/new-york-city-has-300-million-methane-leak",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-12-09"
     },
     {
       "title": "Galileo may have built a remarkable telescope that history forgot",
@@ -569,12 +577,44 @@
       "date": "2026-11-29"
     },
     {
+      "title": "Time may be far stranger than we realize. Scientists have a way to test it",
+      "description": "Time may be far stranger than we realize, and scientists have proposed a way to detect clocks experiencing multiple flows of time simultaneously. Using atomic clocks with dramatically enhanced sensitivity, researchers hope to reveal a never-before-observed quantum effect that could transform our understanding of time and gravity.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261120075558.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-11-21"
+    },
+    {
       "title": "NASA pushes Mars helicopter blades beyond the speed of sound",
       "description": "NASA has successfully tested Mars helicopter rotor blades at supersonic speeds, boosting potential lift by 30% and overcoming a major obstacle to more powerful aircraft on the Red Planet. The breakthrough could enable next-generation helicopters to carry heavier scientific equipment, fly farther, and explore places beyond the reach of traditional rovers.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261117033920.htm",
       "source": "ScienceDaily Tech",
       "field": "technology",
       "date": "2026-11-18"
+    },
+    {
+      "title": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
+      "description": "France reacts to investigation that found government underestimated radiation exposure",
+      "link": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "New York City has a $300 million methane leak",
+      "description": "Inefficient boilers vent the planet-warming gas without properly burning it",
+      "link": "https://www.science.org/content/article/new-york-city-has-300-million-methane-leak",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "In refugee camps in Bangladesh, one in five adults has hepatitis C",
+      "description": "Aid groups have launched a major effort to find and treat Rohingya refugees infected with the liver-destroying virus",
+      "link": "https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-12-03"
     },
     {
       "title": "Scientists scramble to track lead plume from planned U.S. Army blast",
@@ -593,156 +633,20 @@
       "date": "2026-11-17"
     },
     {
-      "title": "Satellites and boots on the ground uncover rampant gas flaring in Ecuador’s Amazon",
-      "description": "Researchers find dozens of new sites violating a landmark Ecuadorian ruling that ordered the flares’ shutdown by 2030",
-      "link": "https://www.science.org/content/article/satellites-and-boots-ground-uncover-rampant-gas-flaring-ecuador-s-amazon",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
-      "description": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
-      "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Juking the Stats: A New Model Examines Police Misreporting of Crimes",
-      "description": "Anyone familiar with HBO's crime show The Wire likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime. Though based on true stories gathered by former Baltimore Sun reporter and show writer David Simon, The Wire is a fictionalized drama. But the practice of manipulating crime data is very real, says Caltech's Michael Gibilisco, professor of political science.\"When I look at a department's crime reports, I might be trying to figure out whether a new policy reduced crime,\" Gibilisc",
-      "link": "https://www.caltech.edu/about/news/juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
-      "source": "Caltech",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Powering up for a pivotal moment",
-      "description": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
-      "link": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "Physicist Marvin Cohen honored for his theoretical research on new materials",
-      "description": "The American Physical Society awarded Cohen its Medal for Exceptional Achievement in Research for developing methods to explain materials’ electronic properties. The post Physicist Marvin Cohen honored for his theoretical research on new materials appeared first on Berkeley News.",
-      "link": "https://physics.berkeley.edu/news/marvin-cohen-awarded-aps-medal-exceptional-achievement-research",
-      "source": "UC Berkeley",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "A breakthrough in magnetism could make AI chips use dramatically less energy",
-      "description": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem that causes promising materials to stop working when made extremely thin. Remarkably, the new technique not only preserves the materials' electrical and magnetic properties at nearly atomic thicknesses but also gives them enhanced magnetic capabilities",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-11-13"
-    },
-    {
-      "title": "A new protocol “purifies” qubits to preserve their fragile states",
-      "description": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
-      "link": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "description": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
       "source": "MIT News",
       "field": "technology",
       "date": "2026-12-09"
     },
     {
-      "title": "A better way to identify unknown molecules",
-      "description": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-      "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "description": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
       "source": "MIT News",
       "field": "technology",
       "date": "2026-12-09"
-    },
-    {
-      "title": "Lipid Tail Shape Determines How Fats Affect Cellular Stress",
-      "description": "The dietary fats we consume can have a large effect on our health, providing essential energy and support for various functions, while also contributing to obesity, cardiovascular disease, and metabolic conditions. But not all fats—a type of lipid—are created equal: Saturated fats, like those found in red meat and whole dairy products, tend to have negative effects on health, while unsaturated fats, from sources like olive oil, fish, and nuts, have been shown to reduce cardiovascular disease incidents in clinical studies.Saturated lipids are known to cause cellular stress and toxicity (known a",
-      "link": "https://www.caltech.edu/about/news/lipid-tail-shape-determines-how-fats-affect-cellular-stress",
-      "source": "Caltech",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "What does it mean to be a scientist in a world with AI?",
-      "description": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "The next big weight-loss drug is already raising unexpected safety questions",
-      "description": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-      "description": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-      "description": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Harvard-led team receives $12 million in federal funds to advance quantum computing with AI",
-      "description": "Project unites MIT, Cornell, three national labs, tech partners as part of Genesis Mission",
-      "link": "https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-11-20"
-    },
-    {
-      "title": "Timely, far-reaching theta waves help organize cognition, study shows",
-      "description": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
-      "link": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Scientists accidentally solve a chemistry mystery that lasted 60 years",
-      "description": "After more than 60 years of unsuccessful attempts, scientists have finally isolated stable examples of elusive boron-oxygen molecules once considered too unstable to capture. The surprising breakthrough, achieved using relatively simple chemical reactions, could pave the way for an entirely new class of exotic compounds.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261103003205.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "Many more victims of nuclear tests in French Polynesia set to receive compensation",
-      "description": "France reacts to investigation that found government underestimated radiation exposure",
-      "link": "https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "In refugee camps in Bangladesh, one in five adults has hepatitis C",
-      "description": "Aid groups have launched a major effort to find and treat Rohingya refugees infected with the liver-destroying virus",
-      "link": "https://www.science.org/content/article/refugee-camps-bangladesh-one-five-adults-has-hepatitis-c",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-12-03"
     },
     {
       "title": "Europe looks beyond its giant telescope to its next big bet",
@@ -753,20 +657,12 @@
       "date": "2026-11-25"
     },
     {
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "description": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam. The findings expose unexpected limits to what quantum physics can achieve.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-      "source": "ScienceDaily Tech",
+      "title": "Satellites and boots on the ground uncover rampant gas flaring in Ecuador’s Amazon",
+      "description": "Researchers find dozens of new sites violating a landmark Ecuadorian ruling that ordered the flares’ shutdown by 2030",
+      "link": "https://www.science.org/content/article/satellites-and-boots-ground-uncover-rampant-gas-flaring-ecuador-s-amazon",
+      "source": "Science",
       "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "description": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-02"
+      "date": "2026-11-12"
     },
     {
       "title": "U.S. approval of cheap, generic HIV prevention shot may boost global rollout",
@@ -775,6 +671,22 @@
       "source": "Science",
       "field": "technology",
       "date": "2026-11-02"
+    },
+    {
+      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
+      "description": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
+      "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+      "description": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
+      "link": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-07"
     },
     {
       "title": "Graduate class introduces little-known Dutch artworks to the world",
@@ -799,6 +711,94 @@
       "source": "MIT News",
       "field": "technology",
       "date": "2026-12-06"
+    },
+    {
+      "title": "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce",
+      "description": "Under the partnership, Lam Research Corp. will commit $25M+ over five years to boost chip-making research, AI fab tools, and engineering training at Berkeley. The post Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce appeared first on Berkeley News.",
+      "link": "https://news.berkeley.edu/2026/12/11/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce/",
+      "source": "UC Berkeley",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "The Ups and Downs of Robot Sounds",
+      "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always star",
+      "link": "https://spectrum.ieee.org/robot-sounds",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Harvard-led team receives $12 million in federal funds to advance quantum computing with AI",
+      "description": "Project unites MIT, Cornell, three national labs, tech partners as part of Genesis Mission",
+      "link": "https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/",
+      "source": "Harvard Gazette",
+      "field": "technology",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "The next big weight-loss drug is already raising unexpected safety questions",
+      "description": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "description": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "A breakthrough in magnetism could make AI chips use dramatically less energy",
+      "description": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem that causes promising materials to stop working when made extremely thin. Remarkably, the new technique not only preserves the materials' electrical and magnetic properties at nearly atomic thicknesses but also gives them enhanced magnetic capabilities",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-11-13"
+    },
+    {
+      "title": "Juking the Stats: A New Model Examines Police Misreporting of Crimes",
+      "description": "Anyone familiar with HBO's crime show The Wire likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime. Though based on true stories gathered by former Baltimore Sun reporter and show writer David Simon, The Wire is a fictionalized drama. But the practice of manipulating crime data is very real, says Caltech's Michael Gibilisco, professor of political science.\"When I look at a department's crime reports, I might be trying to figure out whether a new policy reduced crime,\" Gibilisc",
+      "link": "https://www.caltech.edu/about/news/juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
+      "source": "Caltech",
+      "field": "technology",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "description": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Powering up for a pivotal moment",
+      "description": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
+      "link": "https://news.mit.edu/2026/powering-up-for-pivotal-moment-1102",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-11-02"
     },
     {
       "title": "School of Social Welfare receives $10 million anonymous gift to elevate social work education",
@@ -833,14 +833,6 @@
       "date": "2026-12-03"
     },
     {
-      "title": "Caltech Mourns the Passing of Ted Scudder, 1930–2026",
-      "description": "Thayer (Ted) Scudder, Caltech's only professor of anthropology for the latter half of the 20th century, passed away October 22 at the age of 96. He was regarded as a leading specialist on dams and their lasting effects on communities and global ecosystems.\"Ted will be remembered as a world expert on the subject of forced population resettlement due to the construction of large dam projects,\" says economic anthropologist Jean Ensminger, Caltech's Edie and Lew Wasserman Professor of Social Sciences, Emeritus. \"As a result of this work, Ted also developed a passion for the long-term study of a si",
-      "link": "https://www.caltech.edu/about/news/caltech-mourns-the-passing-of-ted-scudder-19302026",
-      "source": "Caltech",
-      "field": "education",
-      "date": "2026-10-28"
-    },
-    {
       "title": "IEEE Program Schools Preuniversity Educators On Tech Topics",
       "description": "Now in their third year, the IEEE TryEngineering educator sessions continue to empower preuniversity teachers with specialized professional development programs on engineering topics and classroom-tested lessons. This year’s sessions, held across the United States, have focused on educating teachers about artificial intelligence and semiconductor technology. One session was held in Egypt. In all, 54 educators learned about the engineering design process this year. They received an overview of TryEngineering resources including the Making of a Microchip and Train Your Tree lesson plans. Worksho",
       "link": "https://spectrum.ieee.org/ieee-preuniversity",
@@ -865,38 +857,6 @@
       "date": "2026-12-10"
     },
     {
-      "title": "ADB Approves $30 Million Financing to Build More Resilient, Safer, and Reliable Road Links in Cambodia’s Siem Reap Province",
-      "description": "ADB has approved a $30 million concessional loan to help Cambodia improve a key road corridor in Siem Reap Province, strengthening resilience to floods, waterlogging, and extreme heat while improving connectivity, road safety, and access to markets and essential services.",
-      "link": "https://www.adb.org/news/adb-approves-30-million-financing-build-more-resilient-safer-and-reliable-road-links-cambodia",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "ADB and Australia Partner to Help Expand Quality Rural Health Care in Papua New Guinea",
-      "description": "ADB has approved a $100 million concessional loan to advance the quality and coverage of rural health services in Papua New Guinea.",
-      "link": "https://www.adb.org/news/adb-and-australia-partner-help-expand-quality-rural-health-care-papua-new-guinea",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "ADB Approves $650 Million Loan to Advance Resilience in the Philippines",
-      "description": "ADB has approved a $650 million policy-based loan to help the Philippines advance reforms and commitments related to the changing climate into tangible actions, strengthen resilience and food and energy security, and support sustainable, low-carbon growth.",
-      "link": "https://www.adb.org/news/adb-approves-650-million-loan-advance-resilience-philippines",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ADB Approves $98 Million Loan to Advance Digital Transformation in Sri Lanka",
-      "description": "ADB has approved a $98 million loan to support Sri Lanka’s efforts to build an inclusive, secure, and resilient digital economy, enhance public service delivery, and strengthen the foundations for private sector-led growth.",
-      "link": "https://www.adb.org/news/adb-approves-98-million-loan-advance-digital-transformation-sri-lanka",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-10"
-    },
-    {
       "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
       "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
@@ -913,9 +873,17 @@
       "date": "2026-12-11"
     },
     {
-      "title": "ADB Approves Project to Equip Mongolia’s Workforce with Skills for Modern Agriculture",
-      "description": "ADB has approved $20 million in loans to help Mongolia develop the skills needed to make its agriculture sector more productive, modern, and resilient.",
-      "link": "https://www.adb.org/news/adb-approves-project-equip-mongolia-workforce-skills-modern-agriculture",
+      "title": "ADB Approves $30 Million Financing to Build More Resilient, Safer, and Reliable Road Links in Cambodia’s Siem Reap Province",
+      "description": "ADB has approved a $30 million concessional loan to help Cambodia improve a key road corridor in Siem Reap Province, strengthening resilience to floods, waterlogging, and extreme heat while improving connectivity, road safety, and access to markets and essential services.",
+      "link": "https://www.adb.org/news/adb-approves-30-million-financing-build-more-resilient-safer-and-reliable-road-links-cambodia",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "ADB and Australia Partner to Help Expand Quality Rural Health Care in Papua New Guinea",
+      "description": "ADB has approved a $100 million concessional loan to advance the quality and coverage of rural health services in Papua New Guinea.",
+      "link": "https://www.adb.org/news/adb-and-australia-partner-help-expand-quality-rural-health-care-papua-new-guinea",
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-12-09"
@@ -929,12 +897,44 @@
       "date": "2026-12-08"
     },
     {
+      "title": "ADB Approves $650 Million Loan to Advance Resilience in the Philippines",
+      "description": "ADB has approved a $650 million policy-based loan to help the Philippines advance reforms and commitments related to the changing climate into tangible actions, strengthen resilience and food and energy security, and support sustainable, low-carbon growth.",
+      "link": "https://www.adb.org/news/adb-approves-650-million-loan-advance-resilience-philippines",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-07"
+    },
+    {
       "title": "ADB Approves $290 Million in Loans to Improve Road Connectivity in Bihar and Sikkim, India",
       "description": "ADB has approved $290.47 million in loans for two road projects in Bihar and Sikkim, India, to upgrade major district roads, improve resilience to extreme weather and natural hazards, and ensure undisrupted connectivity to markets and essential services.",
       "link": "https://www.adb.org/news/adb-approves-290-million-loans-improve-road-connectivity-bihar-and-sikkim-india",
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-12-07"
+    },
+    {
+      "title": "ADB to Help Expand Agricultural Finance, Strengthen Agribusiness Competitiveness in Sri Lanka",
+      "description": "ADB has approved a $102.5 million package to help transform Sri Lanka's agriculture sector by expanding access to finance, strengthening agricultural value chains, improving market access, and supporting women-led agribusinesses.",
+      "link": "https://www.adb.org/news/adb-help-expand-agricultural-finance-strengthen-agribusiness-competitiveness-sri-lanka",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "ADB Approves $98 Million Loan to Advance Digital Transformation in Sri Lanka",
+      "description": "ADB has approved a $98 million loan to support Sri Lanka’s efforts to build an inclusive, secure, and resilient digital economy, enhance public service delivery, and strengthen the foundations for private sector-led growth.",
+      "link": "https://www.adb.org/news/adb-approves-98-million-loan-advance-digital-transformation-sri-lanka",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "ADB Approves Project to Equip Mongolia’s Workforce with Skills for Modern Agriculture",
+      "description": "ADB has approved $20 million in loans to help Mongolia develop the skills needed to make its agriculture sector more productive, modern, and resilient.",
+      "link": "https://www.adb.org/news/adb-approves-project-equip-mongolia-workforce-skills-modern-agriculture",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-09"
     },
     {
       "title": "ADB Approves $22.1 Million in Grants to Support Samoa’s Fiscal Resilience and Digital Transformation",
@@ -977,14 +977,6 @@
       "date": "2026-12-04"
     },
     {
-      "title": "ADB to Help Expand Agricultural Finance, Strengthen Agribusiness Competitiveness in Sri Lanka",
-      "description": "ADB has approved a $102.5 million package to help transform Sri Lanka's agriculture sector by expanding access to finance, strengthening agricultural value chains, improving market access, and supporting women-led agribusinesses.",
-      "link": "https://www.adb.org/news/adb-help-expand-agricultural-finance-strengthen-agribusiness-competitiveness-sri-lanka",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-03"
-    },
-    {
       "title": "ADB Approves $246 Million Loan to Strengthen Georgian Railway and Enhance Regional Connectivity",
       "description": "ADB has approved a €219 million ($246 million equivalent) loan to strengthen JSC Georgian Railway’s operational and institutional capacity to respond to freight and passenger traffic demand, improve service reliability and sustainable operations, and reinforce Georgia’s competitive position along the Middle Corridor, which largely coincides with the Central Asia Regional Economic Cooperation (CAREC) Corridor 2.",
       "link": "https://www.adb.org/news/adb-approves-246-million-loan-strengthen-georgian-railway-and-enhance-regional-connectivity",
@@ -1009,6 +1001,22 @@
       "date": "2026-12-02"
     },
     {
+      "title": "ADB Grants to Boost Health Care, Nutrition, and Livelihoods for Vulnerable Households in Afghanistan",
+      "description": "ADB has approved $253.5 million in grant financing to sustain essential health care and nutrition services, strengthen resilience to disasters triggered by natural hazards, and improve livelihoods for the Afghan people.",
+      "link": "https://www.adb.org/news/adb-grants-boost-health-care-nutrition-and-livelihoods-vulnerable-households-afghanistan",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "ADB Approves $350 Million Financial Package to Advance Modern Education in Bangladesh",
+      "description": "DHAKA, BANGLADESH (2 December 2026) — The Asian Development Bank (ADB) has approved a $350 million finance package to help Bangladesh provide more than 21 million students with equitable access to quality, modern, and inclusive education. The program will also modernize teaching and upgrade skills of 852,000 teachers, education leaders, and managers nationwide. The package is comprised of a $300 million results-based loan and a $50 million grant from the Global Partnership for Education fund. which will support the government’s NextGen Education Program, covering preprimary, primary, and secon",
+      "link": "https://www.adb.org/news/adb-approves-350-million-financial-package-advance-modern-education-bangladesh",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-02"
+    },
+    {
       "title": "ADB Increases Vanuatu Support as Earthquake Recovery, Middle East Impacts Converge",
       "description": "ADB has approved a $10 million grant to help Vanuatu protect its economic recovery from rising costs linked to the Middle East conflict while expanding access to financial services and supporting private businesses. The financing includes an additional $5 million under ADB’s response to the economic fallout from the conflict.",
       "link": "https://www.adb.org/news/adb-increases-vanuatu-support-earthquake-recovery-middle-east-impacts-converge",
@@ -1028,6 +1036,14 @@
       "title": "ADB Approves $150 Million Loan to Support Improved Governance, Accountability for PNG's Public Sector",
       "description": "ADB has approved a $150 million loan for subprogram 2 of the Papua New Guinea Strengthening Public Sector Management Program to advance implementation of the government's public sector reform agenda.",
       "link": "https://www.adb.org/news/adb-approves-150-million-loan-support-improved-governance-accountability-pngs-public-sector",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "ADB Approves $50 Million Reform Program to Improve Water Supply and Sanitation Services in the Kathmandu Valley",
+      "description": "ADB has approved a $50 million policy-based loan and a $750,000 technical assistance grant for a comprehensive reform program to improve water supply and sewerage services in the Kathmandu Valley through stronger institutions, utility reforms, and better service delivery.",
+      "link": "https://www.adb.org/news/adb-approves-50-million-reform-program-improve-water-supply-and-sanitation-services-kathmandu",
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-27"
@@ -1081,60 +1097,12 @@
       "date": "2026-11-17"
     },
     {
-      "title": "ADB Launches New Country Partnership Strategy for the People’s Republic of China",
-      "description": "ADB launched a new country partnership strategy (CPS) for the People’s Republic of China for 2026–2031, supporting the country’s high-quality development and expanding collaboration on solutions that can benefit Asia and the Pacific.",
-      "link": "https://www.adb.org/news/adb-launches-new-country-partnership-strategy-people-republic-china",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "ADB Approves $350 Million Financial Package to Advance Modern Education in Bangladesh",
-      "description": "DHAKA, BANGLADESH (2 December 2026) — The Asian Development Bank (ADB) has approved a $350 million finance package to help Bangladesh provide more than 21 million students with equitable access to quality, modern, and inclusive education. The program will also modernize teaching and upgrade skills of 852,000 teachers, education leaders, and managers nationwide. The package is comprised of a $300 million results-based loan and a $50 million grant from the Global Partnership for Education fund. which will support the government’s NextGen Education Program, covering preprimary, primary, and secon",
-      "link": "https://www.adb.org/news/adb-approves-350-million-financial-package-advance-modern-education-bangladesh",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "ADB Approves $50 Million Reform Program to Improve Water Supply and Sanitation Services in the Kathmandu Valley",
-      "description": "ADB has approved a $50 million policy-based loan and a $750,000 technical assistance grant for a comprehensive reform program to improve water supply and sewerage services in the Kathmandu Valley through stronger institutions, utility reforms, and better service delivery.",
-      "link": "https://www.adb.org/news/adb-approves-50-million-reform-program-improve-water-supply-and-sanitation-services-kathmandu",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "We’re hiring a Communications and Editorial Officer",
-      "description": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
-      "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
-      "source": "Our World in Data",
-      "field": "development",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "World News in Brief: Children killed in Myanmar strike, new violence flares in Mozambique, an Internet affordability milestone",
-      "description": "A school in Myanmar has been hit in an airstrike, with three children reported killed and five others injured, according to UN Children’s Fund UNICEF.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168729",
-      "source": "UN News Development",
-      "field": "development",
-      "date": "2026-11-03"
-    },
-    {
       "title": "ADB, World Bank Group Sign Second Sovereign Exposure Exchange Agreement",
       "description": "ADB and the World Bank Group have signed a $2 billion sovereign exposure exchange agreement to reduce portfolio concentration risks and expand capacity to support their developing member countries.",
       "link": "https://www.adb.org/news/adb-world-bank-group-sign-second-sovereign-exposure-exchange-agreement",
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-25"
-    },
-    {
-      "title": "ADB, Indonesia to Accelerate the Shift to Affordable and Sustainable Energy",
-      "description": "ADB has approved the second subprogram of the Affordable and Sustainable Energy Transition Program, supporting Indonesia’s efforts to strengthen energy security and economic resilience while accelerating the shift to cleaner energy.",
-      "link": "https://www.adb.org/news/adb-indonesia-accelerate-shift-affordable-and-sustainable-energy",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-23"
     },
     {
       "title": "ADB Approves $500 Million Loan to Support Pakistan’s Federal Pension Reforms",
@@ -1153,36 +1121,12 @@
       "date": "2026-12-04"
     },
     {
-      "title": "ADB Grants to Boost Health Care, Nutrition, and Livelihoods for Vulnerable Households in Afghanistan",
-      "description": "ADB has approved $253.5 million in grant financing to sustain essential health care and nutrition services, strengthen resilience to disasters triggered by natural hazards, and improve livelihoods for the Afghan people.",
-      "link": "https://www.adb.org/news/adb-grants-boost-health-care-nutrition-and-livelihoods-vulnerable-households-afghanistan",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-07"
-    },
-    {
       "title": "ADB, Viet Nam Sign $500 Million Loan to Boost Private Sector Growth and Competitiveness",
       "description": "ADB and the Government of Viet Nam have signed a $500 million policy-based loan to strengthen private sector development, build an inclusive environment for businesses, and enhance the country’s competitiveness and resilience to shocks.",
       "link": "https://www.adb.org/news/adb-viet-nam-sign-500-million-loan-boost-private-sector-growth-and-competitiveness",
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-12-03"
-    },
-    {
-      "title": "ADB Approves Facility to Accelerate Preparation of Sustainable Transport Projects in Tajikistan",
-      "description": "ADB has approved a financing facility for preparing sustainable transport projects in Tajikistan, including an initiative to improve public transport in Dushanbe.",
-      "link": "https://www.adb.org/news/adb-approves-facility-accelerate-preparation-sustainable-transport-projects-tajikistan",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-16"
-    },
-    {
-      "title": "ADB Completes $30 Billion ASEAN Pledge with $13 Billion for Resilient Rivers and Digital Economy",
-      "description": "Asian Development Bank (ADB) President Masato Kanda announced two initiatives to mobilize up to $13 billion by 2030 for resilient rivers and the digital economy across Southeast Asia. The announcements complete ADB’s $30 billion pledge to support the development priorities of the Association of Southeast Asian Nations (ASEAN).",
-      "link": "https://www.adb.org/news/adb-completes-30-billion-asean-pledge-13-billion-resilient-rivers-and-digital-economy",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-14"
     },
     {
       "title": "ADB Approves $300 Million Financing to Ensure Safe and Resilient Water Services in Sri Lanka",
@@ -1193,12 +1137,60 @@
       "date": "2026-11-09"
     },
     {
-      "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
-      "description": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+      "title": "We’re hiring a Communications and Editorial Officer",
+      "description": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
+      "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
+      "source": "Our World in Data",
+      "field": "development",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "ADB Launches New Country Partnership Strategy for the People’s Republic of China",
+      "description": "ADB launched a new country partnership strategy (CPS) for the People’s Republic of China for 2026–2031, supporting the country’s high-quality development and expanding collaboration on solutions that can benefit Asia and the Pacific.",
+      "link": "https://www.adb.org/news/adb-launches-new-country-partnership-strategy-people-republic-china",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "World News in Brief: Children killed in Myanmar strike, new violence flares in Mozambique, an Internet affordability milestone",
+      "description": "A school in Myanmar has been hit in an airstrike, with three children reported killed and five others injured, according to UN Children’s Fund UNICEF.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168729",
       "source": "UN News Development",
       "field": "development",
-      "date": "2026-12-01"
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Lao PDR and Viet Nam to Study Expanding Power Trade with ADB Support",
+      "description": "Lao PDR and Viet Nam have agreed to undertake a joint study, to be supported by ADB, of their power infrastructure, regulations, and commercial arrangements as they seek to expand their cross-border electricity trade.",
+      "link": "https://www.adb.org/news/lao-pdr-and-viet-nam-study-expanding-power-trade-adb-support",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
+      "description": "ADB has approved a $52.2 million concessional loan to support Cambodia’s efforts to expand inclusive, reliable, and quality hospital services in six provinces. The project will strengthen health care and security for poor and vulnerable communities and enhance preparedness for floods and other extreme weather events.",
+      "link": "https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "ADB Approves $92.1 Million Loan to Improve Urban Infrastructure and Services in Nagaland, India",
+      "description": "ADB has approved a $92.1 million loan to improve urban water supply, stormwater drainage, urban mobility, disaster resilience, and municipal services in Nagaland, India—benefiting over 450,000 residents.",
+      "link": "https://www.adb.org/news/adb-approves-92-1-million-loan-improve-urban-infrastructure-and-services-nagaland-india",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "ADB Signs $75 Million Loan Deal with Veritas Finance to Enhance Access to Finance for MSMEs in India",
+      "description": "ADB has signed a $75 million loan deal with Veritas Finance Limited to help expand loans to micro, small, and medium-sized enterprises (MSMEs) in India, including at least 30% for eligible women borrowers.",
+      "link": "https://www.adb.org/news/adb-signs-75-million-loan-deal-veritas-finance-enhance-access-finance-msmes-india",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-27"
     },
     {
       "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
@@ -1209,30 +1201,6 @@
       "date": "2026-11-24"
     },
     {
-      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-      "description": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-      "description": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Nobel Prize banquet menu 2026",
-      "description": "MENU Brown crab from Halland with cucumber and sour cream.Served with winter-grown herbs and a broth of crab and tomato. Quail from Skånes-Värsjö, roasted on the bone,farci with its leg, heart and liver served with kale and herbs.Accompanied by preserved autumn mushrooms,celery, apple, truffle and quail jus. Ice cream flavoured with honey from clover and […] The post Nobel Prize banquet menu 2026 appeared first on NobelPrize.org.",
-      "link": "https://www.nobelprize.org/ceremonies/nobel-prize-banquet-menu-2026/",
-      "source": "Nobel Prize",
-      "field": "peace",
-      "date": "2026-12-10"
-    },
-    {
       "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
       "description": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
@@ -1241,28 +1209,12 @@
       "date": "2026-12-07"
     },
     {
-      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-      "description": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+      "description": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
       "source": "UN Peace & Security",
       "field": "peace",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-      "description": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record levels of conflict. The Security Council on Tuesday is weighing these changes, with UN chief António Guterres telling ambassadors, “killer robots must have no place in our future.”",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "All Nobel Prizes 2026",
-      "description": "This lesson covers all the 2026 Nobel Prizes – from molecular mirror images and groundbreaking brain research to international law and literature inspired by ancient Greece. This is a ready to use Nobel Prize lesson on all the 2026 Nobel Prizes. The lesson is designed to take 45 minutes and includes a slideshow with a […] The post All Nobel Prizes 2026 appeared first on NobelPrize.org.",
-      "link": "https://www.nobelprize.org/educational/nobel-prize-lessons/all-prizes-2026/",
-      "source": "Nobel Prize",
-      "field": "peace",
-      "date": "2026-11-26"
+      "date": "2026-12-07"
     },
     {
       "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
@@ -1287,6 +1239,30 @@
       "source": "UN Peace & Security",
       "field": "peace",
       "date": "2026-12-02"
+    },
+    {
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "description": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
+      "description": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168903",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
+      "description": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record levels of conflict. The Security Council on Tuesday is weighing these changes, with UN chief António Guterres telling ambassadors, “killer robots must have no place in our future.”",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-11-24"
     },
     {
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
@@ -1329,14 +1305,6 @@
       "date": "2026-11-17"
     },
     {
-      "title": "Lebanon: Devastation awaits returnees as UN peacekeepers prepare exit",
-      "description": "The situation in southern Lebanon remains volatile and extremely difficult for communities trying to rebuild their lives, UN peacekeepers based there report, despite a significant decrease in hostilities following an agreement in June between the United States, Lebanon and Israel.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168784",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-11-11"
-    },
-    {
       "title": "World News in Brief: 300,000 displaced in Lebanon, Türk ‘deeply concerned’ over Novaya Gazeta closure, $50 million refugee appeal, World Cities Day",
       "description": "More than 300,000 people displaced since early March remain internally displaced in Lebanon, where the humanitarian crisis is “far from over,” according to the UN’s aid coordination office (OCHA).",
       "link": "https://news.un.org/feed/view/en/story/2026/10/1168713",
@@ -1345,28 +1313,36 @@
       "date": "2026-10-30"
     },
     {
+      "title": "Nobel Prize banquet menu 2026",
+      "description": "MENU Brown crab from Halland with cucumber and sour cream.Served with winter-grown herbs and a broth of crab and tomato. Quail from Skånes-Värsjö, roasted on the bone,farci with its leg, heart and liver served with kale and herbs.Accompanied by preserved autumn mushrooms,celery, apple, truffle and quail jus. Ice cream flavoured with honey from clover and […] The post Nobel Prize banquet menu 2026 appeared first on NobelPrize.org.",
+      "link": "https://www.nobelprize.org/ceremonies/nobel-prize-banquet-menu-2026/",
+      "source": "Nobel Prize",
+      "field": "peace",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "All Nobel Prizes 2026",
+      "description": "This lesson covers all the 2026 Nobel Prizes – from molecular mirror images and groundbreaking brain research to international law and literature inspired by ancient Greece. This is a ready to use Nobel Prize lesson on all the 2026 Nobel Prizes. The lesson is designed to take 45 minutes and includes a slideshow with a […] The post All Nobel Prizes 2026 appeared first on NobelPrize.org.",
+      "link": "https://www.nobelprize.org/educational/nobel-prize-lessons/all-prizes-2026/",
+      "source": "Nobel Prize",
+      "field": "peace",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "Lebanon: Devastation awaits returnees as UN peacekeepers prepare exit",
+      "description": "The situation in southern Lebanon remains volatile and extremely difficult for communities trying to rebuild their lives, UN peacekeepers based there report, despite a significant decrease in hostilities following an agreement in June between the United States, Lebanon and Israel.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168784",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-11-11"
+    },
+    {
       "title": "Security Council LIVE: Can new technology keep the world’s sea lanes safe?",
       "description": "Cheap drones, autonomous vessels and cyberattacks are changing the threats to the world’s shipping lanes – and the tools to counter them. At an open debate on Thursday, the Security Council is weighing how emerging technologies could both endanger and protect seafarers, global trade and food and energy supplies.",
       "link": "https://news.un.org/feed/view/en/story/2026/10/1168698",
       "source": "UN Peace & Security",
       "field": "peace",
       "date": "2026-10-29"
-    },
-    {
-      "title": "UN human rights chief urges better protection of civilians in conflicts",
-      "description": "Youth-led protests against corruption and inequality in Serbia, Bangladesh, Nepal and Madagascar reflect a growing demand for reinforcing human rights around the world, UN human rights chief Volker Türk said at a press briefing on Wednesday.",
-      "link": "https://news.un.org/feed/view/en/story/2026/10/1168695",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-10-28"
-    },
-    {
-      "title": "Protecting the storytellers: Women journalists on the frontline of conflict",
-      "description": "As online abuse, gender-based attacks and impunity ramp up the threats to women reporting from crisis zones, journalists and UN leaders are calling for urgent action to protect those who document conflict.",
-      "link": "https://news.un.org/feed/view/en/story/2026/10/1168691",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-10-28"
     },
     {
       "title": "2026 economic sciences prize: One-minute crash course",
@@ -1415,6 +1391,14 @@
       "source": "NASA",
       "field": "space",
       "date": "2026-11-27"
+    },
+    {
+      "title": "After eight years in space, two spacecraft make history at Mercury",
+      "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "source": "ScienceDaily Tech",
+      "field": "space",
+      "date": "2026-12-11"
     },
     {
       "title": "NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth",
@@ -1769,6 +1753,30 @@
       "date": "2026-12-11"
     },
     {
+      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+      "description": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "description": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Scientists accidentally solve a chemistry mystery that lasted 60 years",
+      "description": "After more than 60 years of unsuccessful attempts, scientists have finally isolated stable examples of elusive boron-oxygen molecules once considered too unstable to capture. The surprising breakthrough, achieved using relatively simple chemical reactions, could pave the way for an entirely new class of exotic compounds.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261103003205.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-11-06"
+    },
+    {
       "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
       "description": "Launched nearly 50 years ago in 1977, NASA’s Voyager 1 on Wednesday, Nov. 18 will have traveled one light-day from Earth, which is more than 16 billion miles (25.9 billion kilometers). Voyager 1 is the most distant human-made object, and any light from Earth would take 24 hours to reach the spacecraft. NASA will highlight […]",
       "link": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
@@ -1801,12 +1809,28 @@
       "date": "2026-11-02"
     },
     {
-      "title": "Artemis III SLS Core Stage Joins Boosters at Kennedy",
-      "description": "NASA’s Artemis III SLS (Space Launch System) core stage is integrated alongside the twin solid rocket boosters on Oct. 28 inside the Vehicle Assembly Building’s High Bay 3 at NASA’s Kennedy Space Center in Florida. Technicians lifted the 212-foot rocket stage from the facility’s High Bay 2 using a one-of-a kind lifting beam designed […]",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-core-stage-joins-boosters-at-kennedy/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-10-28"
+      "title": "A new protocol “purifies” qubits to preserve their fragile states",
+      "description": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
+      "link": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "A better way to identify unknown molecules",
+      "description": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Lipid Tail Shape Determines How Fats Affect Cellular Stress",
+      "description": "The dietary fats we consume can have a large effect on our health, providing essential energy and support for various functions, while also contributing to obesity, cardiovascular disease, and metabolic conditions. But not all fats—a type of lipid—are created equal: Saturated fats, like those found in red meat and whole dairy products, tend to have negative effects on health, while unsaturated fats, from sources like olive oil, fish, and nuts, have been shown to reduce cardiovascular disease incidents in clinical studies.Saturated lipids are known to cause cellular stress and toxicity (known a",
+      "link": "https://www.caltech.edu/about/news/lipid-tail-shape-determines-how-fats-affect-cellular-stress",
+      "source": "Caltech",
+      "field": "technology",
+      "date": "2026-12-09"
     },
     {
       "title": "Roman Space Telescope's First Images Showcase \"Delightful Bestiary of Galaxies\" and More",
@@ -1857,52 +1881,140 @@
       "date": "2026-11-18"
     },
     {
-      "title": "Five Caltech Faculty Selected by Meta to Help Solve Open Problems in AI",
-      "description": "Caltech has been selected by Meta as one of five academic partners across the US to receive access to their latest artificial intelligence (AI) models, along with research funding and collaboration opportunities. New research agreements with five faculty members will expand on a strategic partnership between the Institute and Meta to advance breakthroughs across physics, chemistry, biology, computer science, and mathematics.The selected Caltech faculty members will receive research grants for up to three years, plus access to frontier Muse AI models through Meta's first-party application progr",
-      "link": "https://www.caltech.edu/about/news/five-caltech-faculty-selected-by-meta-to-help-solve-open-problems-in-ai",
-      "source": "Caltech",
+      "title": "Physicist Marvin Cohen honored for his theoretical research on new materials",
+      "description": "The American Physical Society awarded Cohen its Medal for Exceptional Achievement in Research for developing methods to explain materials’ electronic properties. The post Physicist Marvin Cohen honored for his theoretical research on new materials appeared first on Berkeley News.",
+      "link": "https://physics.berkeley.edu/news/marvin-cohen-awarded-aps-medal-exceptional-achievement-research",
+      "source": "UC Berkeley",
       "field": "technology",
-      "date": "2026-10-28"
+      "date": "2026-12-10"
     },
     {
-      "title": "A tiny electronic device that learns like the brain could transform AI",
-      "description": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic functions.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-      "source": "ScienceDaily Tech",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Tech Review",
       "field": "technology",
       "date": "2026-12-01"
     },
     {
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "description": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The technology could help researchers harness the brain’s remarkable energy efficiency to develop more sustainable AI systems.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "source": "ScienceDaily Tech",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
+      "description": "Initiative offers teachers research-backed guidance on how technology can boost or impair learning",
+      "link": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
+      "source": "Harvard Gazette",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Using spatial AI to create the cities of tomorrow",
+      "description": "College of Environmental Design researchers are harnessing computer vision, neural networks, and computational design to better understand — and improve — our built environment. The post Using spatial AI to create the cities of tomorrow appeared first on Berkeley News.",
+      "link": "https://ced.berkeley.edu/news/spatial-ai-supercharging-research-to-create-the-cities-of-tomorrow",
+      "source": "UC Berkeley",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "UC Berkeley celebrates release of new Campus Sustainability Plan",
+      "description": "The plan builds on Berkeley's deeply established leadership in sustainability across operations, buildings, research, and academic and co-curricular programming. The post UC Berkeley celebrates release of new Campus Sustainability Plan appeared first on Berkeley News.",
+      "link": "https://sustainability.berkeley.edu/news/uc-berkeley-celebrates-release-new-campus-sustainability-plan",
+      "source": "UC Berkeley",
+      "field": "technology",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "John Whelan named VP for human resources",
+      "description": "HR leader with experience at Yale, Indiana, and Baylor will succeed Manuel Cuevas-Trisán",
+      "link": "https://news.harvard.edu/gazette/story/2026/12/john-whelan-named-vp-for-human-resources/",
+      "source": "Harvard Gazette",
+      "field": "technology",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
+      "description": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent programs but as a global system of influence—one that shapes industries, guides research, advances education, and strengthens communities. IEEE’s scope is extraordinary. Our technical standards help sh",
+      "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
+      "source": "IEEE Spectrum",
       "field": "technology",
       "date": "2026-12-01"
     },
     {
-      "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
-      "description": "Positrons are the antimatter counterpart of an electron. Physicists trapped a positron and cooled it to temperatures near absolute zero. Positron is suspended in a wall-free trap, safely separated from ordinary matter. Team will conduct most precise comparison yet between matter and antimatter. Any difference between the electron and positron could expose cracks in the Standard Model of particle physics.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
-      "source": "ScienceDaily Tech",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "source": "MIT Tech Review",
       "field": "technology",
-      "date": "2026-11-25"
+      "date": "2026-12-01"
     },
     {
-      "title": "Physicists just sent an unblockable message through a brick wall using gravity",
-      "description": "Scientists have successfully transmitted a message through a brick wall using nothing but gravity, an old elevator, and an incredibly sensitive detector. By moving a massive counterweight between two positions, researchers encoded the word \"Gravity\" into tiny changes in gravitational pull. Unlike Wi-Fi or radio signals, gravity passes through ordinary barriers without being blocked, offering a potentially revolutionary way to communicate.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-11-25"
+      "title": "ADB, Indonesia to Accelerate the Shift to Affordable and Sustainable Energy",
+      "description": "ADB has approved the second subprogram of the Affordable and Sustainable Energy Transition Program, supporting Indonesia’s efforts to strengthen energy security and economic resilience while accelerating the shift to cleaner energy.",
+      "link": "https://www.adb.org/news/adb-indonesia-accelerate-shift-affordable-and-sustainable-energy",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-23"
     },
     {
-      "title": "Scientists turn Moon dust into LEGO-like bricks for future lunar bases",
-      "description": "Scientists have found a way to 3D-print Moon dust into LEGO-like bricks, raising the possibility of building lunar bases using materials already on the Moon. The experimental blocks still need to be strengthened, but the technology could transform how humans construct permanent settlements beyond Earth.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261119194525.htm",
-      "source": "ScienceDaily Tech",
+      "title": "ADB Approves Facility to Accelerate Preparation of Sustainable Transport Projects in Tajikistan",
+      "description": "ADB has approved a financing facility for preparing sustainable transport projects in Tajikistan, including an initiative to improve public transport in Dushanbe.",
+      "link": "https://www.adb.org/news/adb-approves-facility-accelerate-preparation-sustainable-transport-projects-tajikistan",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "ADB Completes $30 Billion ASEAN Pledge with $13 Billion for Resilient Rivers and Digital Economy",
+      "description": "Asian Development Bank (ADB) President Masato Kanda announced two initiatives to mobilize up to $13 billion by 2030 for resilient rivers and the digital economy across Southeast Asia. The announcements complete ADB’s $30 billion pledge to support the development priorities of the Association of Southeast Asian Nations (ASEAN).",
+      "link": "https://www.adb.org/news/adb-completes-30-billion-asean-pledge-13-billion-resilient-rivers-and-digital-economy",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-14"
+    },
+    {
+      "title": "ADB, GCF, and Partners Launch $1 Billion Program to Protect Pacific Communities",
+      "description": "ANTALYA, TÜRKIYE (11 November 2026) – The Asian Development Bank (ADB), the Green Climate Fund (GCF), the governments of the Cook Islands and Palau, and partners today launched a major new initiative to help Pacific island communities protect their homes, livelihoods, and infrastructure from rising seas and increasingly destructive storms. The ADB program aims to mobilize more than $1 billion in financing to support 14 Pacific island economies.",
+      "link": "https://www.adb.org/news/adb-gcf-and-partners-launch-1-billion-program-protect-pacific-communities",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+      "description": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+      "source": "UN News Development",
+      "field": "development",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Getting real on Day 1",
+      "description": "Interfaith program — expanding in second year — has sparked candid conversations on topics that once felt fraught, say students",
+      "link": "https://news.harvard.edu/gazette/story/2026/12/getting-real-on-day-1/",
+      "source": "Harvard Gazette",
       "field": "technology",
-      "date": "2026-11-20"
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…",
+      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-08"
     },
     {
       "title": "NASA is racing against time to save the Hubble Space Telescope",
@@ -2025,156 +2137,12 @@
       "date": "2026-11-18"
     },
     {
-      "title": "COP31: Cities rise up the climate agenda as leaders face demands for action",
-      "description": "From flooded homes to melting Himalayan glaciers, the human cost of climate change took centre stage at COP31 on Thursday, as world leaders turned their attention to protecting cities and vulnerable communities, while activists challenged governments to do more.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168792",
-      "source": "UN News SDGs",
-      "field": "development",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "Getting real on Day 1",
-      "description": "Interfaith program — expanding in second year — has sparked candid conversations on topics that once felt fraught, say students",
-      "link": "https://news.harvard.edu/gazette/story/2026/12/getting-real-on-day-1/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "New Data Center Demos an Energy-Saving Mode",
-      "description": "As power-grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads. The strategy represents an about-face from every other AI data center in the world. These facilities exis",
-      "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…",
-      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
-      "description": "Initiative offers teachers research-backed guidance on how technology can boost or impair learning",
-      "link": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Using spatial AI to create the cities of tomorrow",
-      "description": "College of Environmental Design researchers are harnessing computer vision, neural networks, and computational design to better understand — and improve — our built environment. The post Using spatial AI to create the cities of tomorrow appeared first on Berkeley News.",
-      "link": "https://ced.berkeley.edu/news/spatial-ai-supercharging-research-to-create-the-cities-of-tomorrow",
-      "source": "UC Berkeley",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Lao PDR and Viet Nam to Study Expanding Power Trade with ADB Support",
-      "description": "Lao PDR and Viet Nam have agreed to undertake a joint study, to be supported by ADB, of their power infrastructure, regulations, and commercial arrangements as they seek to expand their cross-border electricity trade.",
-      "link": "https://www.adb.org/news/lao-pdr-and-viet-nam-study-expanding-power-trade-adb-support",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
-      "description": "ADB has approved a $52.2 million concessional loan to support Cambodia’s efforts to expand inclusive, reliable, and quality hospital services in six provinces. The project will strengthen health care and security for poor and vulnerable communities and enhance preparedness for floods and other extreme weather events.",
-      "link": "https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "ADB Approves $92.1 Million Loan to Improve Urban Infrastructure and Services in Nagaland, India",
-      "description": "ADB has approved a $92.1 million loan to improve urban water supply, stormwater drainage, urban mobility, disaster resilience, and municipal services in Nagaland, India—benefiting over 450,000 residents.",
-      "link": "https://www.adb.org/news/adb-approves-92-1-million-loan-improve-urban-infrastructure-and-services-nagaland-india",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "UC Berkeley celebrates release of new Campus Sustainability Plan",
-      "description": "The plan builds on Berkeley's deeply established leadership in sustainability across operations, buildings, research, and academic and co-curricular programming. The post UC Berkeley celebrates release of new Campus Sustainability Plan appeared first on Berkeley News.",
-      "link": "https://sustainability.berkeley.edu/news/uc-berkeley-celebrates-release-new-campus-sustainability-plan",
-      "source": "UC Berkeley",
-      "field": "technology",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "John Whelan named VP for human resources",
-      "description": "HR leader with experience at Yale, Indiana, and Baylor will succeed Manuel Cuevas-Trisán",
-      "link": "https://news.harvard.edu/gazette/story/2026/12/john-whelan-named-vp-for-human-resources/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "IEEE President’s Note: A Global Enterprise, A Shared Mission",
-      "description": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes. Serving as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent programs but as a global system of influence—one that shapes industries, guides research, advances education, and strengthens communities. IEEE’s scope is extraordinary. Our technical standards help sh",
-      "link": "https://spectrum.ieee.org/ieee-president-note-december-2026",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
-      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "ADB Signs $75 Million Loan Deal with Veritas Finance to Enhance Access to Finance for MSMEs in India",
-      "description": "ADB has signed a $75 million loan deal with Veritas Finance Limited to help expand loans to micro, small, and medium-sized enterprises (MSMEs) in India, including at least 30% for eligible women borrowers.",
-      "link": "https://www.adb.org/news/adb-signs-75-million-loan-deal-veritas-finance-enhance-access-finance-msmes-india",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "ADB, GCF, and Partners Launch $1 Billion Program to Protect Pacific Communities",
-      "description": "ANTALYA, TÜRKIYE (11 November 2026) – The Asian Development Bank (ADB), the Green Climate Fund (GCF), the governments of the Cook Islands and Palau, and partners today launched a major new initiative to help Pacific island communities protect their homes, livelihoods, and infrastructure from rising seas and increasingly destructive storms. The ADB program aims to mobilize more than $1 billion in financing to support 14 Pacific island economies.",
-      "link": "https://www.adb.org/news/adb-gcf-and-partners-launch-1-billion-program-protect-pacific-communities",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-11"
-    },
-    {
       "title": "ADB President Meets People’s Republic of China Premier, Marking 40 Years of Partnership",
       "description": "ADB President Masato Kanda met with Premier Li Qiang and Finance Minister Lan Fo'an in Beijing this week as ADB and the People's Republic of China marked 40 years of partnership. Discussions focused on the achievements of the four-decade partnership and the cooperation underpinning those results, including on knowledge sharing, and ongoing economic reforms under the country's 15th Five-Year Plan.",
       "link": "https://www.adb.org/news/adb-president-meets-people-republic-china-premier-marking-40-years-partnership",
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-26"
-    },
-    {
-      "title": "Mitsubishi Electric Research Lab CEO on How He Reached the C-Suite",
-      "description": "The trajectory from researcher to top executive at a leading R&D organization doesn’t happen overnight. It took Anthony Vetro nearly 30 years to climb the corporate ladder at Mitsubishi Electric Research Laboratories, in Cambridge, Mass. He joined MERL in 1996, right out of college, and he has worked there ever since. Vetro probably is best known for his research in multimedia signal processing, focusing on video compression. Anthony Vetro Employer Mitsubishi Electric Research Laboratories, in Cambridge, Mass. Title President and CEO Member grade Fellow Alma mater Polytechnic Institute of Broo",
-      "link": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-11-24"
     },
     {
       "title": "Joint MDB Statement for COP31",
@@ -2207,6 +2175,14 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-10-30"
+    },
+    {
+      "title": "COP31: Cities rise up the climate agenda as leaders face demands for action",
+      "description": "From flooded homes to melting Himalayan glaciers, the human cost of climate change took centre stage at COP31 on Thursday, as world leaders turned their attention to protecting cities and vulnerable communities, while activists challenged governments to do more.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168792",
+      "source": "UN News SDGs",
+      "field": "development",
+      "date": "2026-11-12"
     },
     {
       "title": "Afghanistan opium production jumps fivefold as farmers find ways round Taliban ban",
