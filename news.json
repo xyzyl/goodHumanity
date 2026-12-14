@@ -1,20 +1,20 @@
 {
   "date": "2026-12-14",
-  "lastUpdated": "2026-12-14T03:05:46.054Z",
+  "lastUpdated": "2026-12-14T20:20:01.961Z",
   "metadata": {
     "version": "3.0",
-    "executionTime": "28.8s",
+    "executionTime": "29.2s",
     "sourcesQueried": 42,
-    "sourcesSuccessful": 32,
-    "totalCandidates": 262,
-    "totalSelected": 262,
+    "sourcesSuccessful": 31,
+    "totalCandidates": 272,
+    "totalSelected": 264,
     "entriesByField": {
       "health": 14,
-      "climate": 23,
+      "climate": 24,
       "energy": 8,
       "technology": 66,
       "education": 5,
-      "development": 59,
+      "development": 60,
       "peace": 19,
       "agriculture": 2,
       "space": 66
@@ -33,7 +33,7 @@
         "changed": 0
       },
       "technology": {
-        "kept": 0,
+        "kept": 6,
         "changed": 0
       },
       "education": {
@@ -53,14 +53,14 @@
         "changed": 0
       },
       "space": {
-        "kept": 3,
+        "kept": 2,
         "changed": 0
       }
     },
     "qualityMetrics": {
-      "highScoreEntries": 56,
-      "topTierSources": 127,
-      "highCredibilitySources": 225
+      "highScoreEntries": 61,
+      "topTierSources": 130,
+      "highCredibilitySources": 226
     }
   },
   "entries": [
@@ -71,6 +71,14 @@
       "source": "The Lancet",
       "field": "health",
       "date": "2026-11-24"
+    },
+    {
+      "title": "[Articles] Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry",
+      "description": "In this non-randomised registry analysis of patients with left main coronary artery disease, there was no statistically detectable difference in all-cause mortality between PCI and CABG. For patients considered suitable for either strategy, multidisciplinary Heart Team discussion might help patients and clinicians weigh potential trade-offs in the choice between PCI and CABG. These findings are observational and cannot establish causal treatment effects or equivalence in survival.",
+      "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02104-5/fulltext?rss=yes",
+      "source": "The Lancet",
+      "field": "health",
+      "date": "2026-11-03"
     },
     {
       "title": "Decades of gains against AIDS could unravel as HIV funding dries up",
@@ -89,30 +97,6 @@
       "date": "2026-12-10"
     },
     {
-      "title": "Gavi Alliance and Global Polio Eradication Initiative Boards move from integrated planning to integrated delivery at Third Joint Session",
-      "description": "Geneva, Switzerland, 8 December 2026—The Board of Gavi, the Vaccine Alliance (Gavi) and the Polio Oversight Board of the Global Polio Eradication Initiative (GPEI) met for a third joint session to discuss how to expand their collaboration. That collaboration is already delivering—polio teams are finding children who have missed routine vaccines and referring them for […]",
-      "link": "https://polioeradication.org/news/gavi-alliance-and-global-polio-eradication-initiative-boards-move-from-integrated-planning-to-integrated-delivery-at-third-joint-session/",
-      "source": "Polio Eradication",
-      "field": "health",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "WHO African Region introduces new digital system to help detect poliovirus faster",
-      "description": "Brazzaville 19 November 2026 – The World Health Organization (WHO) Regional Office for Africa has introduced WebIFA (Web-based Information for Action), a new online system that helps laboratories share poliovirus test results faster, track the virus and support timely action to prevent its spread. Launched across the Region this month, WebIFA replaces the older EpiInfo […]",
-      "link": "https://polioeradication.org/news/who-african-region-introduces-new-digital-system-to-help-detect-poliovirus-faster/",
-      "source": "Polio Eradication",
-      "field": "health",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "[Articles] Long-term outcomes after percutaneous coronary intervention with drug-eluting stents versus coronary artery bypass grafting for left main coronary artery disease: a prospective analysis of the multicentre IRIS-MAIN registry",
-      "description": "In this non-randomised registry analysis of patients with left main coronary artery disease, there was no statistically detectable difference in all-cause mortality between PCI and CABG. For patients considered suitable for either strategy, multidisciplinary Heart Team discussion might help patients and clinicians weigh potential trade-offs in the choice between PCI and CABG. These findings are observational and cannot establish causal treatment effects or equivalence in survival.",
-      "link": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02104-5/fulltext?rss=yes",
-      "source": "The Lancet",
-      "field": "health",
-      "date": "2026-11-03"
-    },
-    {
       "title": "New Cancer Therapeutic System Detects and Kills Tumor Cells",
       "description": "The two leading forms of cancer treatment, chemotherapy and drug-based targeted inhibitors, each have their own limitations. Chemotherapy kills both cancerous and healthy cells. Targeted inhibitors specifically target diseased cells, but they work slowly, giving cancer cells time to evolve to resist their effects.Now, researchers at Caltech have developed a new approach that overcomes both of these limitations. Their engineered protein circuits can sense RAS, the most commonly mutated gene associated with cancer, and quickly kill cells with RAS mutations. In mouse studies, the circuit, which c",
       "link": "https://www.caltech.edu/about/news/new-cancer-therapeutic-system-detects-and-kills-tumor-cells",
@@ -129,20 +113,20 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Illuminating Brain Tumors Using Acoustic Tools",
-      "description": "Glioblastoma, a common highly malignant brain cancer, is particularly tricky to treat: The tumors often advance quickly, invading brain tissue with tentacle-like growths that make them hard to fully remove, meaning recurrence is all too common, often occurring within months despite aggressive treatment.To gain a better understanding of how they grow and better track them during and after surgery, a Caltech-led team has developed two new methods to visualize glioblastomas using combinations of ultrasound, gas vesicles, and a material they call \"acoustic tumor paint.\"\"Glioblastomas are both toug",
-      "link": "https://www.caltech.edu/about/news/illuminating-brain-tumors-using-acoustic-tools",
-      "source": "Caltech",
-      "field": "health",
-      "date": "2026-12-04"
-    },
-    {
       "title": "Tiny Robots Deliver Treatments to the Brain",
       "description": "As the primary command center of our bodies, human brains have several layers of protection to help keep them safe from dangerous invaders. Unfortunately, some of these safeguards—in particular, the blood–brain barrier (BBB)—make it hard to deliver medications to this essential organ.Researchers led by Caltech's Wei Gao, professor of medical engineering and a Heritage Medical Research Institute Investigator, have now developed a nanorobotic system called BrainBots that can successfully cross the BBB to deliver lifesaving therapeutics for neurological disorders and other diseases, including can",
       "link": "https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain",
       "source": "Caltech",
       "field": "health",
       "date": "2026-11-25"
+    },
+    {
+      "title": "Gavi Alliance and Global Polio Eradication Initiative Boards move from integrated planning to integrated delivery at Third Joint Session",
+      "description": "Geneva, Switzerland, 8 December 2026—The Board of Gavi, the Vaccine Alliance (Gavi) and the Polio Oversight Board of the Global Polio Eradication Initiative (GPEI) met for a third joint session to discuss how to expand their collaboration. That collaboration is already delivering—polio teams are finding children who have missed routine vaccines and referring them for […]",
+      "link": "https://polioeradication.org/news/gavi-alliance-and-global-polio-eradication-initiative-boards-move-from-integrated-planning-to-integrated-delivery-at-third-joint-session/",
+      "source": "Polio Eradication",
+      "field": "health",
+      "date": "2026-12-08"
     },
     {
       "title": "Remembering Elias Durry – A true polio eradicator",
@@ -153,12 +137,28 @@
       "date": "2026-12-04"
     },
     {
+      "title": "WHO African Region introduces new digital system to help detect poliovirus faster",
+      "description": "Brazzaville 19 November 2026 – The World Health Organization (WHO) Regional Office for Africa has introduced WebIFA (Web-based Information for Action), a new online system that helps laboratories share poliovirus test results faster, track the virus and support timely action to prevent its spread. Launched across the Region this month, WebIFA replaces the older EpiInfo […]",
+      "link": "https://polioeradication.org/news/who-african-region-introduces-new-digital-system-to-help-detect-poliovirus-faster/",
+      "source": "Polio Eradication",
+      "field": "health",
+      "date": "2026-11-25"
+    },
+    {
       "title": "How AI is helping to reinforce polio surveillance in Africa",
       "description": "Brazzaville—Every week, the polio eradication programme at the World Health Organization (WHO) Regional Office for Africa receives surveillance and operational data from the region’s 47 countries. From poliovirus detections and laboratory results to vaccination campaign coverage and health facility visits, this information is essential to guiding outbreak response and reaching every child. But with growing […]",
       "link": "https://polioeradication.org/news/how-ai-is-helping-to-reinforce-polio-surveillance-in-africa/",
       "source": "Polio Eradication",
       "field": "health",
       "date": "2026-11-18"
+    },
+    {
+      "title": "Illuminating Brain Tumors Using Acoustic Tools",
+      "description": "Glioblastoma, a common highly malignant brain cancer, is particularly tricky to treat: The tumors often advance quickly, invading brain tissue with tentacle-like growths that make them hard to fully remove, meaning recurrence is all too common, often occurring within months despite aggressive treatment.To gain a better understanding of how they grow and better track them during and after surgery, a Caltech-led team has developed two new methods to visualize glioblastomas using combinations of ultrasound, gas vesicles, and a material they call \"acoustic tumor paint.\"\"Glioblastomas are both toug",
+      "link": "https://www.caltech.edu/about/news/illuminating-brain-tumors-using-acoustic-tools",
+      "source": "Caltech",
+      "field": "health",
+      "date": "2026-12-04"
     },
     {
       "title": "The final push to end polio: A conversation with WHO’s Chris Wolff",
@@ -177,12 +177,28 @@
       "date": "2026-11-11"
     },
     {
+      "title": "Europe, China Hit Major EV Milestones",
+      "description": "In both China and Europe, sales of electric cars are reaching new milestones, while in the U.S. the market for EVs continues to shrink. Read more on E360 →",
+      "link": "https://e360.yale.edu/digest/europe-china-evs",
+      "source": "Yale E360",
+      "field": "climate",
+      "date": "2026-12-14"
+    },
+    {
       "title": "NOAA weather modeling hits key milestone with Rapid Refresh Forecast System debut",
       "description": "NOAA weather modeling hits key milestone with Rapid Refresh Forecast System debut RRFS delivers earlier, more accurate forecasts to support protection of life, property November 5, 2026 A shelf cloud and thunderstorm cross the Hudson River from Jersey City, New Jersey, into lower Manhattan, seen from the 86th-floor observation deck of the Empire State Building on August 07, 2026, in New York City. (Image credit: Gary Hershorn/Getty Images) NOAA marked an important milestone in numerical weather modeling on November 3 with the implementation of a next-generation rapid-update forecast system by ",
       "link": "https://www.noaa.gov/news-release/noaa-weather-modeling-hits-key-milestone-with-rapid-refresh-forecast-system-debut",
       "source": "NOAA",
       "field": "climate",
       "date": "2026-11-04"
+    },
+    {
+      "title": "Caltech Launches OCO Science Applications and Partnerships Center",
+      "description": "The Orbiting Carbon Observatory missions (OCO-2 and OCO-3) are the world's most accurate space-based missions for tracking carbon dioxide, identifying where carbon is being emitted and where land and oceans are partially absorbing it from the atmosphere. Caltech has now launched a new initiative, the OCO Science Applications and Partnerships Center, to develop publicly available tools to significantly advance our understanding of Earth's carbon cycle and facilitating data-driven decision making in areas ranging from forestry to agriculture to resilience planning.The data produced by the OCO mi",
+      "link": "https://www.caltech.edu/about/news/caltech-launches-oco-science-applications-and-partnerships-center",
+      "source": "Caltech",
+      "field": "climate",
+      "date": "2026-12-01"
     },
     {
       "title": "COP31: The push to protect warming oceans reaches the negotiating table",
@@ -217,28 +233,12 @@
       "date": "2026-12-02"
     },
     {
-      "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
-      "description": "The COP31 climate talks in Antalya, Turkey, have failed to reach agreement on a “pact” that lacked clear references to… The post COP31: Key outcomes agreed at the UN climate talks in Antalya appeared first on Carbon Brief.",
-      "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
-      "source": "Carbon Brief",
-      "field": "climate",
-      "date": "2026-11-23"
-    },
-    {
       "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
       "description": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic November 24, 2026 A NOAA satellite view of the eye of Hurricane Isaias approaching the U.S. Gulf coast in daytime on October 9, 2026. (Image credit: NOAA Satellites) Download Image The 2026 hurricane season, which officially ends November 30, will be remembered as a year of contrasts between the Atlantic and Pacific, a classic indication of a hurricane season influenced by a very strong El Nino. Below normal activity across the Atlantic basin was offset by above-average activity in the Pacific, includi",
       "link": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
       "source": "NOAA",
       "field": "climate",
       "date": "2026-11-24"
-    },
-    {
-      "title": "University of Alaska Fairbanks Oral History Program's Project Jukebox",
-      "description": "University of Alaska Fairbanks Oral History Program's Project Jukebox A shelf cloud and thunderstorm cross the Hudson River from Jersey City, New Jersey, into lower Manhattan, seen from the 86th-floor observation deck of the Empire State Building on August 07, 2026, in New York City. (Image credit: Gary Hershorn/Getty Images) November 6, 2026 EXT link test 0 Off",
-      "link": "https://www.noaa.gov/news/project-jukebox-ext",
-      "source": "NOAA",
-      "field": "climate",
-      "date": "2026-11-06"
     },
     {
       "title": "NOAA, NASA release measurements of 2026 ozone hole",
@@ -249,12 +249,12 @@
       "date": "2026-11-03"
     },
     {
-      "title": "Caltech Launches OCO Science Applications and Partnerships Center",
-      "description": "The Orbiting Carbon Observatory missions (OCO-2 and OCO-3) are the world's most accurate space-based missions for tracking carbon dioxide, identifying where carbon is being emitted and where land and oceans are partially absorbing it from the atmosphere. Caltech has now launched a new initiative, the OCO Science Applications and Partnerships Center, to develop publicly available tools to significantly advance our understanding of Earth's carbon cycle and facilitating data-driven decision making in areas ranging from forestry to agriculture to resilience planning.The data produced by the OCO mi",
-      "link": "https://www.caltech.edu/about/news/caltech-launches-oco-science-applications-and-partnerships-center",
-      "source": "Caltech",
+      "title": "AI gets climate science right – until users push back",
+      "description": "The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168817",
+      "source": "UN News Climate",
       "field": "climate",
-      "date": "2026-12-01"
+      "date": "2026-11-16"
     },
     {
       "title": "Less Ice, More Fire: Report Details Stark Changes in Warming Arctic",
@@ -273,6 +273,14 @@
       "date": "2026-12-01"
     },
     {
+      "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
+      "description": "The COP31 climate talks in Antalya, Turkey, have failed to reach agreement on a “pact” that lacked clear references to… The post COP31: Key outcomes agreed at the UN climate talks in Antalya appeared first on Carbon Brief.",
+      "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+      "source": "Carbon Brief",
+      "field": "climate",
+      "date": "2026-11-23"
+    },
+    {
       "title": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data",
       "description": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring “Use Cases in the Display and Communication of Complex NOAA Scientific Data”. We had over 200 attendees and featured presentations from six different ProTech Prime vendors and their teams. Please find a copy of their presentations here offsite link. We plan to hold future ProTechnology Innovation Showcases regularly, co",
       "link": "https://www.noaa.gov/acquisition-grants/protech/news/protechnology-innovation-showcase-from-surface-of-sun-to-depths-of-ocean-use-cases-in-display-and",
@@ -281,20 +289,20 @@
       "date": "2026-11-23"
     },
     {
+      "title": "University of Alaska Fairbanks Oral History Program's Project Jukebox",
+      "description": "University of Alaska Fairbanks Oral History Program's Project Jukebox A shelf cloud and thunderstorm cross the Hudson River from Jersey City, New Jersey, into lower Manhattan, seen from the 86th-floor observation deck of the Empire State Building on August 07, 2026, in New York City. (Image credit: Gary Hershorn/Getty Images) November 6, 2026 EXT link test 0 Off",
+      "link": "https://www.noaa.gov/news/project-jukebox-ext",
+      "source": "NOAA",
+      "field": "climate",
+      "date": "2026-11-06"
+    },
+    {
       "title": "Maine partners update shoreline maps to improve coastal planning",
       "description": "(Image credit: Peter Slovinsky, Maine Geological Survey) Download Image November 4, 2026 . Ocean & Coasts Climate-Ready Coasts 0 Off",
       "link": "https://www.noaa.gov/stories/maine-partners-update-shoreline-maps-to-improve-coastal-planning",
       "source": "NOAA",
       "field": "climate",
       "date": "2026-11-04"
-    },
-    {
-      "title": "AI gets climate science right – until users push back",
-      "description": "The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168817",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-11-16"
     },
     {
       "title": "From Japan to Rwanda, early warnings are saving lives – but millions remain unprotected",
@@ -433,6 +441,46 @@
       "date": "2026-12-04"
     },
     {
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "description": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Gideon Yu Elected to the Board of Trustees",
+      "description": "Gideon Yu, co-owner and former president of the San Francisco 49ers and founder and managing partner of Series X Capital, has been elected to the Caltech Board of Trustees.\"From a global perspective, the institution I'd put my chips behind when it comes to science, technology, and fundamental research is Caltech,\" says Yu. \"It's one of a very small number of elite institutions that this world needs. That is not something I say lightly.\"Yu's affinity for Caltech dates back to an early fascination with math and science. \"I remember staying up all night reading Black Holes and Time Warps by Kip T",
+      "link": "https://www.caltech.edu/about/news/gideon-yu-elected-to-board-of-trustees",
+      "source": "Caltech",
+      "field": "technology",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "AI guardrails, America at 250 and exploring inequality: UC Berkeley’s top stories of 2026",
+      "description": "A look back at 12 of the biggest stories, discoveries and campus milestones from UC Berkeley News this year. The post AI guardrails, America at 250 and exploring inequality: UC Berkeley’s top stories of 2026 appeared first on Berkeley News.",
+      "link": "https://news.berkeley.edu/2026/12/14/ai-guardrails-america-at-250-and-exploring-inequality-uc-berkeleys-top-stories-of-2026/",
+      "source": "UC Berkeley",
+      "field": "technology",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+      "description": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the co",
+      "link": "https://spectrum.ieee.org/erector-set-inventor",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-01"
+    },
+    {
       "title": "The Ups and Downs of Robot Sounds",
       "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always star",
       "link": "https://spectrum.ieee.org/robot-sounds",
@@ -449,12 +497,20 @@
       "date": "2026-12-02"
     },
     {
-      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-      "description": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the co",
-      "link": "https://spectrum.ieee.org/erector-set-inventor",
-      "source": "IEEE Spectrum",
+      "title": "Diamonds aren’t forever at eight times the speed of sound",
+      "description": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "source": "ScienceDaily Tech",
       "field": "technology",
-      "date": "2026-12-01"
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "description": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-14"
     },
     {
       "title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
@@ -577,6 +633,22 @@
       "date": "2026-11-17"
     },
     {
+      "title": "Satellites and boots on the ground uncover rampant gas flaring in Ecuador’s Amazon",
+      "description": "Researchers find dozens of new sites violating a landmark Ecuadorian ruling that ordered the flares’ shutdown by 2030",
+      "link": "https://www.science.org/content/article/satellites-and-boots-ground-uncover-rampant-gas-flaring-ecuador-s-amazon",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-11-12"
+    },
+    {
+      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
+      "description": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
+      "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-10"
+    },
+    {
       "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
       "description": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
       "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
@@ -591,6 +663,38 @@
       "source": "MIT News",
       "field": "technology",
       "date": "2026-12-09"
+    },
+    {
+      "title": "Europe looks beyond its giant telescope to its next big bet",
+      "description": "With its 39-meter scope nearly complete, the European Southern Observatory weighs bids for a next-generation instrument",
+      "link": "https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "U.S. approval of cheap, generic HIV prevention shot may boost global rollout",
+      "description": "Indian company pledges to sell injectable lenacapavir in low- and middle-income countries for only $40 a year",
+      "link": "https://www.science.org/content/article/u-s-approval-cheap-generic-hiv-prevention-shot-may-boost-global-rollout",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "From Earth, a new view of the universe",
+      "description": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
+      "link": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Juking the Stats: A New Model Examines Police Misreporting of Crimes",
+      "description": "Anyone familiar with HBO's crime show The Wire likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime. Though based on true stories gathered by former Baltimore Sun reporter and show writer David Simon, The Wire is a fictionalized drama. But the practice of manipulating crime data is very real, says Caltech's Michael Gibilisco, professor of political science.\"When I look at a department's crime reports, I might be trying to figure out whether a new policy reduced crime,\" Gibilisc",
+      "link": "https://www.caltech.edu/about/news/juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
+      "source": "Caltech",
+      "field": "technology",
+      "date": "2026-12-10"
     },
     {
       "title": "What does it mean to be a scientist in a world with AI?",
@@ -625,36 +729,12 @@
       "date": "2026-11-02"
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
+      "title": "Three faculty innovators elected fellows of the National Academy of Inventors",
+      "description": "A UC Berkeley bioengineer and two chemists were honored for exceptional achievements that \"will continue to influence science, technology and society for generations.\" The post Three faculty innovators elected fellows of the National Academy of Inventors appeared first on Berkeley News.",
+      "link": "https://chemistry.berkeley.edu/news/three-uc-berkeley-innovators-elected-national-academy-inventors",
+      "source": "UC Berkeley",
       "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "AI beats humans at creative writing but has one surprising weakness",
-      "description": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-      "description": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "Galileo may have built a remarkable telescope that history forgot",
-      "description": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-03"
+      "date": "2026-12-12"
     },
     {
       "title": "The Download: An AI doomsday forecast and the end of gas stations",
@@ -673,6 +753,14 @@
       "date": "2026-12-09"
     },
     {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-01"
+    },
+    {
       "title": "ADB, Republic of Korea Establish $20 Million Fund to Expand AI Across Asia and the Pacific",
       "description": "ADB and the Republic of Korea have signed an agreement establishing a $20 million fund to help Asia and the Pacific use artificial intelligence (AI) to improve health care, education, agriculture, and public services, while managing the risks the technology poses.",
       "link": "https://www.adb.org/news/adb-republic-korea-establish-20-million-fund-expand-ai-across-asia-and-pacific",
@@ -689,92 +777,12 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Europe looks beyond its giant telescope to its next big bet",
-      "description": "With its 39-meter scope nearly complete, the European Southern Observatory weighs bids for a next-generation instrument",
-      "link": "https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Scientists accidentally solve a chemistry mystery that lasted 60 years",
-      "description": "After more than 60 years of unsuccessful attempts, scientists have finally isolated stable examples of elusive boron-oxygen molecules once considered too unstable to capture. The surprising breakthrough, achieved using relatively simple chemical reactions, could pave the way for an entirely new class of exotic compounds.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261103003205.htm",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "description": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
       "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-11-06"
-    },
-    {
-      "title": "U.S. approval of cheap, generic HIV prevention shot may boost global rollout",
-      "description": "Indian company pledges to sell injectable lenacapavir in low- and middle-income countries for only $40 a year",
-      "link": "https://www.science.org/content/article/u-s-approval-cheap-generic-hiv-prevention-shot-may-boost-global-rollout",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "Rethinking How to Use AI Tools in Math",
-      "description": "In the midst of a controversy that is upending the math community, Caltech students brought 300 undergraduate and graduate students to campus to ask: How can we do math better in the age of AI?During a 40-hour event that took place November 13–15, dubbed the Mathathon, students, fueled by coffee and energy drinks, worked in teams to tackle not open problems in their field but old ones, some of which were solved decades ago. The goal, according to the Caltech student organizers, was to both heal a fractured community as well as find new ways to deepen human insight using AI technologies rather ",
-      "link": "https://www.caltech.edu/about/news/rethinking-how-to-use-ai-tools-in-math",
-      "source": "Caltech",
-      "field": "technology",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "From Earth, a new view of the universe",
-      "description": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
-      "link": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
-      "source": "MIT News",
       "field": "technology",
       "date": "2026-12-11"
-    },
-    {
-      "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
-      "description": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
-      "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Juking the Stats: A New Model Examines Police Misreporting of Crimes",
-      "description": "Anyone familiar with HBO's crime show The Wire likely remembers the often-discussed concept of \"juking the stats,\" in which police commanders push for lower reporting of felonies to reflect an artificial drop in crime. Though based on true stories gathered by former Baltimore Sun reporter and show writer David Simon, The Wire is a fictionalized drama. But the practice of manipulating crime data is very real, says Caltech's Michael Gibilisco, professor of political science.\"When I look at a department's crime reports, I might be trying to figure out whether a new policy reduced crime,\" Gibilisc",
-      "link": "https://www.caltech.edu/about/news/juking-the-stats-a-new-model-examines-police-misreporting-of-crimes",
-      "source": "Caltech",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Satellites and boots on the ground uncover rampant gas flaring in Ecuador’s Amazon",
-      "description": "Researchers find dozens of new sites violating a landmark Ecuadorian ruling that ordered the flares’ shutdown by 2030",
-      "link": "https://www.science.org/content/article/satellites-and-boots-ground-uncover-rampant-gas-flaring-ecuador-s-amazon",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-11-12"
-    },
-    {
-      "title": "A breakthrough in magnetism could make AI chips use dramatically less energy",
-      "description": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem that causes promising materials to stop working when made extremely thin. Remarkably, the new technique not only preserves the materials' electrical and magnetic properties at nearly atomic thicknesses but also gives them enhanced magnetic capabilities",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-11-13"
-    },
-    {
-      "title": "Three faculty innovators elected fellows of the National Academy of Inventors",
-      "description": "A UC Berkeley bioengineer and two chemists were honored for exceptional achievements that \"will continue to influence science, technology and society for generations.\" The post Three faculty innovators elected fellows of the National Academy of Inventors appeared first on Berkeley News.",
-      "link": "https://chemistry.berkeley.edu/news/three-uc-berkeley-innovators-elected-national-academy-inventors",
-      "source": "UC Berkeley",
-      "field": "technology",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-      "description": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-03"
     },
     {
       "title": "School of Social Welfare receives $10 million anonymous gift to elevate social work education",
@@ -825,6 +833,14 @@
       "date": "2026-12-03"
     },
     {
+      "title": "Tracking data on cyberattacks and security vulnerabilities",
+      "description": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
+      "link": "https://ourworldindata.org/cyberattacks",
+      "source": "Our World in Data",
+      "field": "development",
+      "date": "2026-12-14"
+    },
+    {
       "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
       "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
@@ -865,6 +881,22 @@
       "date": "2026-12-09"
     },
     {
+      "title": "ADB Approves $98 Million Loan to Advance Digital Transformation in Sri Lanka",
+      "description": "ADB has approved a $98 million loan to support Sri Lanka’s efforts to build an inclusive, secure, and resilient digital economy, enhance public service delivery, and strengthen the foundations for private sector-led growth.",
+      "link": "https://www.adb.org/news/adb-approves-98-million-loan-advance-digital-transformation-sri-lanka",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-10"
+    },
+    {
+      "title": "ADB Approves Project to Equip Mongolia’s Workforce with Skills for Modern Agriculture",
+      "description": "ADB has approved $20 million in loans to help Mongolia develop the skills needed to make its agriculture sector more productive, modern, and resilient.",
+      "link": "https://www.adb.org/news/adb-approves-project-equip-mongolia-workforce-skills-modern-agriculture",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-09"
+    },
+    {
       "title": "ADB Approves $20 Million to Support Preparation of High-Quality Energy Projects in Papua New Guinea",
       "description": "ADB has approved a $20 million concessional loan to Papua New Guinea to support the preparation of high-quality energy projects that are ready for implementation and will advance progress on the country’s energy priorities.",
       "link": "https://www.adb.org/news/adb-approves-20-million-support-preparation-high-quality-energy-projects-papua-new-guinea",
@@ -887,38 +919,6 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-12-07"
-    },
-    {
-      "title": "ADB to Help Expand Agricultural Finance, Strengthen Agribusiness Competitiveness in Sri Lanka",
-      "description": "ADB has approved a $102.5 million package to help transform Sri Lanka's agriculture sector by expanding access to finance, strengthening agricultural value chains, improving market access, and supporting women-led agribusinesses.",
-      "link": "https://www.adb.org/news/adb-help-expand-agricultural-finance-strengthen-agribusiness-competitiveness-sri-lanka",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "ADB Approves $98 Million Loan to Advance Digital Transformation in Sri Lanka",
-      "description": "ADB has approved a $98 million loan to support Sri Lanka’s efforts to build an inclusive, secure, and resilient digital economy, enhance public service delivery, and strengthen the foundations for private sector-led growth.",
-      "link": "https://www.adb.org/news/adb-approves-98-million-loan-advance-digital-transformation-sri-lanka",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-10"
-    },
-    {
-      "title": "ADB Invests $27 Million to Enhance Digital Infrastructure Supply Chain Resilience in Southeast Asia",
-      "description": "ADB has invested $27 million in Eng Teknologi International Pte. Ltd. (Engtek), a precision engineering and manufacturing firm, to strengthen the resilience of the digital infrastructure supply chain in Southeast Asia.",
-      "link": "https://www.adb.org/news/adb-invests-27-million-enhance-digital-infrastructure-supply-chain-resilience-southeast-asia",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "ADB Approves Project to Equip Mongolia’s Workforce with Skills for Modern Agriculture",
-      "description": "ADB has approved $20 million in loans to help Mongolia develop the skills needed to make its agriculture sector more productive, modern, and resilient.",
-      "link": "https://www.adb.org/news/adb-approves-project-equip-mongolia-workforce-skills-modern-agriculture",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-09"
     },
     {
       "title": "ADB Approves $22.1 Million in Grants to Support Samoa’s Fiscal Resilience and Digital Transformation",
@@ -951,6 +951,22 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-12-04"
+    },
+    {
+      "title": "ADB to Help Expand Agricultural Finance, Strengthen Agribusiness Competitiveness in Sri Lanka",
+      "description": "ADB has approved a $102.5 million package to help transform Sri Lanka's agriculture sector by expanding access to finance, strengthening agricultural value chains, improving market access, and supporting women-led agribusinesses.",
+      "link": "https://www.adb.org/news/adb-help-expand-agricultural-finance-strengthen-agribusiness-competitiveness-sri-lanka",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "ADB Invests $27 Million to Enhance Digital Infrastructure Supply Chain Resilience in Southeast Asia",
+      "description": "ADB has invested $27 million in Eng Teknologi International Pte. Ltd. (Engtek), a precision engineering and manufacturing firm, to strengthen the resilience of the digital infrastructure supply chain in Southeast Asia.",
+      "link": "https://www.adb.org/news/adb-invests-27-million-enhance-digital-infrastructure-supply-chain-resilience-southeast-asia",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-11"
     },
     {
       "title": "ADB Approves $40 Million Loan to Expand Access to Affordable Housing Mortgages for Refugees in Armenia",
@@ -1097,6 +1113,14 @@
       "date": "2026-12-02"
     },
     {
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "description": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "source": "UN News SDGs",
+      "field": "development",
+      "date": "2026-12-04"
+    },
+    {
       "title": "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
       "description": "ADB has approved a $52.2 million concessional loan to support Cambodia’s efforts to expand inclusive, reliable, and quality hospital services in six provinces. The project will strengthen health care and security for poor and vulnerable communities and enhance preparedness for floods and other extreme weather events.",
       "link": "https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia",
@@ -1129,6 +1153,14 @@
       "date": "2026-11-25"
     },
     {
+      "title": "ADB, Indonesia to Accelerate the Shift to Affordable and Sustainable Energy",
+      "description": "ADB has approved the second subprogram of the Affordable and Sustainable Energy Transition Program, supporting Indonesia’s efforts to strengthen energy security and economic resilience while accelerating the shift to cleaner energy.",
+      "link": "https://www.adb.org/news/adb-indonesia-accelerate-shift-affordable-and-sustainable-energy",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-23"
+    },
+    {
       "title": "ADB Approves $500 Million Loan to Support Pakistan’s Federal Pension Reforms",
       "description": "ADB has approved a $500 million results-based loan to help Pakistan reform its federal civil pension system.",
       "link": "https://www.adb.org/news/adb-approves-500-million-loan-support-pakistan-federal-pension-reforms",
@@ -1143,30 +1175,6 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-14"
-    },
-    {
-      "title": "ADB Approves $300 Million Financing to Ensure Safe and Resilient Water Services in Sri Lanka",
-      "description": "ADB has approved two projects totaling $300 million to expand and strengthen water supply and sanitation services across Sri Lanka.",
-      "link": "https://www.adb.org/news/adb-approves-300-million-financing-ensure-safe-and-resilient-water-services-sri-lanka",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "ADB, GCF, and Partners Launch $1 Billion Program to Protect Pacific Communities",
-      "description": "ANTALYA, TÜRKIYE (11 November 2026) – The Asian Development Bank (ADB), the Green Climate Fund (GCF), the governments of the Cook Islands and Palau, and partners today launched a major new initiative to help Pacific island communities protect their homes, livelihoods, and infrastructure from rising seas and increasingly destructive storms. The ADB program aims to mobilize more than $1 billion in financing to support 14 Pacific island economies.",
-      "link": "https://www.adb.org/news/adb-gcf-and-partners-launch-1-billion-program-protect-pacific-communities",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-11"
-    },
-    {
-      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
-      "description": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
-      "source": "UN News SDGs",
-      "field": "development",
-      "date": "2026-12-04"
     },
     {
       "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
@@ -1185,12 +1193,12 @@
       "date": "2026-11-24"
     },
     {
-      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-      "description": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "source": "UN Peace & Security",
+      "title": "All Nobel Prizes 2026",
+      "description": "This lesson covers all the 2026 Nobel Prizes – from molecular mirror images and groundbreaking brain research to international law and literature inspired by ancient Greece. This is a ready to use Nobel Prize lesson on all the 2026 Nobel Prizes. The lesson is designed to take 45 minutes and includes a slideshow with a […] The post All Nobel Prizes 2026 appeared first on NobelPrize.org.",
+      "link": "https://www.nobelprize.org/educational/nobel-prize-lessons/all-prizes-2026/",
+      "source": "Nobel Prize",
       "field": "peace",
-      "date": "2026-12-07"
+      "date": "2026-11-26"
     },
     {
       "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
@@ -1209,12 +1217,20 @@
       "date": "2026-11-30"
     },
     {
-      "title": "All Nobel Prizes 2026",
-      "description": "This lesson covers all the 2026 Nobel Prizes – from molecular mirror images and groundbreaking brain research to international law and literature inspired by ancient Greece. This is a ready to use Nobel Prize lesson on all the 2026 Nobel Prizes. The lesson is designed to take 45 minutes and includes a slideshow with a […] The post All Nobel Prizes 2026 appeared first on NobelPrize.org.",
-      "link": "https://www.nobelprize.org/educational/nobel-prize-lessons/all-prizes-2026/",
-      "source": "Nobel Prize",
+      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
+      "description": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
+      "source": "UN Peace & Security",
       "field": "peace",
-      "date": "2026-11-26"
+      "date": "2026-11-30"
+    },
+    {
+      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+      "description": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-12-07"
     },
     {
       "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
@@ -1239,14 +1255,6 @@
       "source": "UN Peace & Security",
       "field": "peace",
       "date": "2026-12-02"
-    },
-    {
-      "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-      "description": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-11-30"
     },
     {
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
@@ -1369,12 +1377,116 @@
       "date": "2026-11-19"
     },
     {
-      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-      "description": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+      "title": "After eight years in space, two spacecraft make history at Mercury",
+      "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+      "source": "ScienceDaily Tech",
+      "field": "space",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+      "description": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
+      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
       "source": "Spaceflight Now",
       "field": "space",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
+    },
+    {
+      "title": "NASA Data to Discovery Challenge",
+      "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+      "description": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
+      "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "description": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Astronaut Installs IROSA",
+      "description": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
+      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
+      "description": "NASA announced Monday that NASA+ content has found its first theatrical home at The Greenbelt Cinema in Greenbelt, Maryland, expanding the agency’s reach across major viewing platforms and bringing space even closer to home. “The National Aeronautics and Space Act of 1958 calls us to share our story of space exploration with the broadest possible […]",
+      "link": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
+      "description": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity, enough to power approximately 16 […]",
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "NASA Invites Media, Public to View Roman Telescope’s First Images",
+      "description": "NASA will release the first images from its Nancy Grace Roman Space Telescope during a live stream from the American Geophysical Union (AGU) Annual Meeting in San Francisco at 3:30 p.m. EST (12:30 p.m. PST) Monday, Dec. 7. The images will showcase the unique scientific capabilities of Roman, which will soon capture deep, panoramic, never-before-seen […]",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-17"
     },
     {
       "title": "NASA Receives 16th Consecutive ‘Clean’ Financial Audit Opinion",
@@ -1393,14 +1505,6 @@
       "date": "2026-12-12"
     },
     {
-      "title": "After eight years in space, two spacecraft make history at Mercury",
-      "description": "BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "source": "ScienceDaily Tech",
-      "field": "space",
-      "date": "2026-12-11"
-    },
-    {
       "title": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
       "description": "NASA’s Voyager 1 has reached an extraordinary milestone, traveling 16.1 billion miles from Earth to become the first spacecraft so distant that its signals take a full day to reach us. Nearly 50 years after launch, the aging probe continues its historic journey through interstellar space, pushing the limits of human exploration despite dwindling power and technical challenges.",
       "link": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm",
@@ -1409,25 +1513,17 @@
       "date": "2026-11-21"
     },
     {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
-      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "source": "NASA",
+      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+      "description": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
+      "source": "Spaceflight Now",
       "field": "space",
-      "date": "2026-12-10"
+      "date": "2026-12-13"
     },
     {
       "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
       "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
       "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "description": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
       "source": "NASA",
       "field": "space",
       "date": "2026-12-09"
@@ -1441,25 +1537,9 @@
       "date": "2026-12-09"
     },
     {
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "description": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]",
-      "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-09"
-    },
-    {
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
       "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
       "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
       "source": "NASA",
       "field": "space",
       "date": "2026-12-08"
@@ -1473,25 +1553,9 @@
       "date": "2026-12-08"
     },
     {
-      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-      "description": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-08"
-    },
-    {
       "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
       "description": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]",
       "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Perseverance Captures a Record-Breaking Drive",
-      "description": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
-      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
       "source": "NASA",
       "field": "space",
       "date": "2026-12-08"
@@ -1505,12 +1569,12 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Astronaut Installs IROSA",
-      "description": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab’s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk",
-      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
       "source": "NASA",
       "field": "space",
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
       "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
@@ -1519,78 +1583,6 @@
       "source": "NASA",
       "field": "space",
       "date": "2026-12-03"
-    },
-    {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Eruption Extends Iwo Jima’s Beach",
-      "description": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
-      "description": "NASA announced Monday that NASA+ content has found its first theatrical home at The Greenbelt Cinema in Greenbelt, Maryland, expanding the agency’s reach across major viewing platforms and bringing space even closer to home. “The National Aeronautics and Space Act of 1958 calls us to share our story of space exploration with the broadest possible […]",
-      "link": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-      "description": "NASA completed a major review for Space Reactor-1 (SR-1) Freedom and locked in key elements of the spacecraft, which is targeted to launch in 2028 and demonstrate nuclear electric propulsion in deep space for the first time. Experts from across the agency, the U.S. Department of Energy (DOE), and industry met at NASA’s Glenn Research […]",
-      "link": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "NASA Seeks Partners to Design First Nuclear Reactor for the Moon",
-      "description": "NASA is seeking industry partners to develop and test the first nuclear reactor designed to provide electricity on the Moon, a major step toward establishing a sustained human presence on the lunar surface. Lunar Reactor-1 (LR-1) will be a small fission power system that will generate 20 kilowatts of electricity, enough to power approximately 16 […]",
-      "link": "https://www.nasa.gov/directorates/rtmd/nasa-seeks-partners-to-design-first-nuclear-reactor-for-the-moon/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "Challenge: Public Input on Life and the World in 2075",
-      "description": "NASA’s Transformational Tools and Technologies (TTT) is gathering public perspectives on life today and how the world may change by 2075. This challenge asks for conceptual ideas about life in 2075 across four challenge topics. Ideas should explore how future aviation or aerospace systems could: Ideas should be conceptual rather than technical. Award: $20,000 in […]",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "NASA Invites Media, Public to View Roman Telescope’s First Images",
-      "description": "NASA will release the first images from its Nancy Grace Roman Space Telescope during a live stream from the American Geophysical Union (AGU) Annual Meeting in San Francisco at 3:30 p.m. EST (12:30 p.m. PST) Monday, Dec. 7. The images will showcase the unique scientific capabilities of Roman, which will soon capture deep, panoramic, never-before-seen […]",
-      "link": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
-      "description": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the sky roughly 1,000 times faster, according to NASA.",
-      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-      "source": "Spaceflight Now",
-      "field": "space",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-04"
     },
     {
       "title": "I Am Artemis: Patricia Ortiz",
@@ -1617,6 +1609,30 @@
       "date": "2026-11-27"
     },
     {
+      "title": "Eruption Extends Iwo Jima’s Beach",
+      "description": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
+      "description": "NASA completed a major review for Space Reactor-1 (SR-1) Freedom and locked in key elements of the spacecraft, which is targeted to launch in 2028 and demonstrate nuclear electric propulsion in deep space for the first time. Experts from across the agency, the U.S. Department of Energy (DOE), and industry met at NASA’s Glenn Research […]",
+      "link": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "Challenge: Public Input on Life and the World in 2075",
+      "description": "NASA’s Transformational Tools and Technologies (TTT) is gathering public perspectives on life today and how the world may change by 2075. This challenge asks for conceptual ideas about life in 2075 across four challenge topics. Ideas should explore how future aviation or aerospace systems could: Ideas should be conceptual rather than technical. Award: $20,000 in […]",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-19"
+    },
+    {
       "title": "New Album of Baby Star Sounds Shared by NASA’s Chandra",
       "description": "A new album from NASA’s Chandra X-ray Observatory collects snapshots of baby stars across the galaxy and beyond and transforms that data into sound. Four new sonifications use data of stars that are actively forming, captured by Chandra and other NASA telescopes By studying places in the universe where stars are currently being born and […]",
       "link": "https://science.nasa.gov/missions/chandra/new-album-of-baby-star-sounds-shared-by-nasas-chandra/",
@@ -1639,38 +1655,6 @@
       "source": "NASA",
       "field": "space",
       "date": "2026-11-24"
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation, Technology, Science Projects",
-      "description": "NASA announced a suite of awards and mission updates on Saturday to expand the agency’s Moon Base exploration, science, and infrastructure capabilities. The investments will advance commercial robotic deliveries, a nuclear-powered rover named PROMISE, launch and orbital transfer services, and surface infrastructure as the agency works with American industry to establish a sustained presence on […]",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-07"
-    },
-    {
-      "title": "Caltech JPL Archival Exhibition: Celebrating 90 Years of Discovery, Innovation, and Exploration",
-      "description": "In the 90 years since Caltech founded the Jet Propulsion Laboratory (JPL), collaboration between researchers on Caltech's campus and at JPL has transformed bold scientific ideas into landmark discoveries and technological innovations. A new exhibition in the Beckman Room on Caltech's campus, Dare Mighty Things: From Rocketry to Space Exploration at Caltech JPL celebrates that shared history and the ingenuity and ambition that continue to drive space exploration forward.Archivists and curators from Caltech's campus and JPL, which the Institute manages for NASA, joined forces to present nearly o",
-      "link": "https://www.caltech.edu/about/news/caltech-jpl-archival-exhibition-celebrating-90-years-of-discovery-innovation-and-exploration",
-      "source": "Caltech",
-      "field": "space",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
-      "description": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
-      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "source": "Spaceflight Now",
-      "field": "space",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "NASA is racing against time to save the Hubble Space Telescope",
-      "description": "NASA is exploring a daring plan to save the legendary Hubble Space Telescope from its eventual fiery plunge into Earth's atmosphere. After more than 35 years of groundbreaking discoveries, Hubble is slowly losing altitude, and without intervention, it could fall back to Earth as early as 2033 or 2034. To keep the iconic observatory operating, NASA is asking private space companies to propose innovative ways to boost Hubble into a higher orbit, upgrade its capabilities, or safely dispose of it when its mission finally ends.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261104012254.htm",
-      "source": "ScienceDaily Tech",
-      "field": "space",
-      "date": "2026-11-04"
     },
     {
       "title": "NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space",
@@ -1697,33 +1681,9 @@
       "date": "2026-11-20"
     },
     {
-      "title": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles",
-      "description": "NASA announced the purchase of multiple modes of transportation to the Moon’s surface and cis-lunar space to help establish an understanding of what’s needed to execute on their Moon Base program agenda.",
-      "link": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
-      "source": "Spaceflight Now",
-      "field": "space",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "El Niño Rains Paint the Atacama",
-      "description": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
-      "link": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-19"
-    },
-    {
       "title": "NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch",
       "description": "NASA, Northrop Grumman, and SpaceX are targeting no earlier than 10:47 a.m. EST, Sunday, Nov. 29, for the next launch delivering science investigations, supplies, and equipment to the International Space Station. The agency also will hold a prelaunch media teleconference on Monday, Nov. 23. Filled with approximately 11,000 pounds of cargo, the Northrop Grumman Cygnus […]",
       "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "Empire State Building Goes Gold for Voyager",
-      "description": "The Empire State Building is seen illuminated in gold to celebrate NASA’s Voyager 1 spacecraft as it was about to pass one light-day away from Earth, a distance reached by no other human-made object, Nov. 17, 2026. The color gold represents the gold-plated copper phonograph record that is flying on Voyager; the Golden Record contains […]",
-      "link": "https://www.nasa.gov/image-article/empire-state-building-goes-gold-for-voyager/",
       "source": "NASA",
       "field": "space",
       "date": "2026-11-18"
@@ -1737,12 +1697,140 @@
       "date": "2026-11-17"
     },
     {
-      "title": "NASA Launches Nuclear Power Systems Student Contest",
-      "description": "NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th grade students in the United States to learn about space nuclear power systems and illustrate how these nuclear “batteries” could help power their lunar exploration vision. Students are also invited to write […]",
-      "link": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
+      "title": "NASA Awards Moon Base Transportation, Technology, Science Projects",
+      "description": "NASA announced a suite of awards and mission updates on Saturday to expand the agency’s Moon Base exploration, science, and infrastructure capabilities. The investments will advance commercial robotic deliveries, a nuclear-powered rover named PROMISE, launch and orbital transfer services, and surface infrastructure as the agency works with American industry to establish a sustained presence on […]",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
       "source": "NASA",
       "field": "space",
-      "date": "2026-11-17"
+      "date": "2026-11-07"
+    },
+    {
+      "title": "What’s Up: November 2026 Skywatching Tips from NASA",
+      "description": "Meteor Showers, a Spacecraft Milestone, and a Supermoon Catch Taurid and Leonid meteors, spot Mars near Jupiter, celebrate Voyager 1’s light-day milestone, and watch November’s supermoon. Skywatching Highlights Transcript A month of meteor showers … a close pairing of Mars and Jupiter … and a supermoon! That’s What’s Up for November. November offers a buffet […]",
+      "link": "https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-02"
+    },
+    {
+      "title": "Roman Space Telescope's First Images Showcase \"Delightful Bestiary of Galaxies\" and More",
+      "description": "The next best thing to touring the wonders of the universe firsthand is to explore the new sprawling cosmic vistas captured by NASA's Nancy Grace Roman Space Telescope.The mission's new images, seven in total, are the first to be released since the telescope launched into space this past summer. The portraits feature a range of astronomical marvels, including the Orion Nebula, tangled galaxies in the Fornax cluster, the bustling center of our Milky Way Galaxy, and a breathtakingly expansive view of a remote cluster of galaxies known as Abell 3128.\"It's a delightful bestiary of galaxies,\" says ",
+      "link": "https://www.caltech.edu/about/news/roman-space-telescopes-first-images-showcase-delightful-bestiary-of-galaxies-and-more",
+      "source": "Caltech",
+      "field": "space",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Caltech JPL Archival Exhibition: Celebrating 90 Years of Discovery, Innovation, and Exploration",
+      "description": "In the 90 years since Caltech founded the Jet Propulsion Laboratory (JPL), collaboration between researchers on Caltech's campus and at JPL has transformed bold scientific ideas into landmark discoveries and technological innovations. A new exhibition in the Beckman Room on Caltech's campus, Dare Mighty Things: From Rocketry to Space Exploration at Caltech JPL celebrates that shared history and the ingenuity and ambition that continue to drive space exploration forward.Archivists and curators from Caltech's campus and JPL, which the Institute manages for NASA, joined forces to present nearly o",
+      "link": "https://www.caltech.edu/about/news/caltech-jpl-archival-exhibition-celebrating-90-years-of-discovery-innovation-and-exploration",
+      "source": "Caltech",
+      "field": "space",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "ADB, GCF, and Partners Launch $1 Billion Program to Protect Pacific Communities",
+      "description": "ANTALYA, TÜRKIYE (11 November 2026) – The Asian Development Bank (ADB), the Green Climate Fund (GCF), the governments of the Cook Islands and Palau, and partners today launched a major new initiative to help Pacific island communities protect their homes, livelihoods, and infrastructure from rising seas and increasingly destructive storms. The ADB program aims to mobilize more than $1 billion in financing to support 14 Pacific island economies.",
+      "link": "https://www.adb.org/news/adb-gcf-and-partners-launch-1-billion-program-protect-pacific-communities",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "ADB Approves $300 Million Financing to Ensure Safe and Resilient Water Services in Sri Lanka",
+      "description": "ADB has approved two projects totaling $300 million to expand and strengthen water supply and sanitation services across Sri Lanka.",
+      "link": "https://www.adb.org/news/adb-approves-300-million-financing-ensure-safe-and-resilient-water-services-sri-lanka",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-09"
+    },
+    {
+      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+      "description": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Galileo may have built a remarkable telescope that history forgot",
+      "description": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes by more than a decade. It could also provide unprecedented insight into Galileo’s experiments with optical technology.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "NASA is racing against time to save the Hubble Space Telescope",
+      "description": "NASA is exploring a daring plan to save the legendary Hubble Space Telescope from its eventual fiery plunge into Earth's atmosphere. After more than 35 years of groundbreaking discoveries, Hubble is slowly losing altitude, and without intervention, it could fall back to Earth as early as 2033 or 2034. To keep the iconic observatory operating, NASA is asking private space companies to propose innovative ways to boost Hubble into a higher orbit, upgrade its capabilities, or safely dispose of it when its mission finally ends.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261104012254.htm",
+      "source": "ScienceDaily Tech",
+      "field": "space",
+      "date": "2026-11-04"
+    },
+    {
+      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+      "description": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
+      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
+      "source": "Spaceflight Now",
+      "field": "space",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
+      "description": "Roman's 2.4-meter (7.9-foot) primary mirror is the same size as the Hubble Space Telescope's, and its images are comparably sharp. But each frame from its 300-megapixel Wide Field Instrument covers more sky than the full moon — a field of view at least 100 times Hubble's, which lets Roman survey the sky roughly 1,000 times faster, according to NASA.",
+      "link": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+      "source": "Spaceflight Now",
+      "field": "space",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
+      "description": "Carbon dioxide (CO2) has been accumulating in the atmosphere more quickly than usual since May 2026, according to satellite measurements. By September 2026, the monthly rates of CO2 increase had almost doubled compared with the average over the past decade, and it stayed that high in October.The rapid increase in carbon dioxide is mainly driven by changes in the tropics, where this year's El Niño—a naturally occurring climate pattern characterized by warmer-than-normal sea-surface temperatures in the central and eastern tropical Pacific Ocean—has brought heat and low rainfall levels to the tro",
+      "link": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+      "source": "Caltech",
+      "field": "technology",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "We’re hiring a Communications and Editorial Officer",
+      "description": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
+      "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
+      "source": "Our World in Data",
+      "field": "development",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "World News in Brief: Children killed in Myanmar strike, new violence flares in Mozambique, an Internet affordability milestone",
+      "description": "A school in Myanmar has been hit in an airstrike, with three children reported killed and five others injured, according to UN Children’s Fund UNICEF.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168729",
+      "source": "UN News Development",
+      "field": "development",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+      "description": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new generation of more efficient solar panels.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "A breakthrough in magnetism could make AI chips use dramatically less energy",
+      "description": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing \"dead layer\" problem that causes promising materials to stop working when made extremely thin. Remarkably, the new technique not only preserves the materials' electrical and magnetic properties at nearly atomic thicknesses but also gives them enhanced magnetic capabilities",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-11-13"
+    },
+    {
+      "title": "Scientists accidentally solve a chemistry mystery that lasted 60 years",
+      "description": "After more than 60 years of unsuccessful attempts, scientists have finally isolated stable examples of elusive boron-oxygen molecules once considered too unstable to capture. The surprising breakthrough, achieved using relatively simple chemical reactions, could pave the way for an entirely new class of exotic compounds.",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261103003205.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-11-06"
     },
     {
       "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
@@ -1759,6 +1847,38 @@
       "source": "Spaceflight Now",
       "field": "space",
       "date": "2026-12-10"
+    },
+    {
+      "title": "NASA seeks to begin ‘intergalactic freight network’ with $1.3 billion block purchase of rockets, orbital transfer vehicles",
+      "description": "NASA announced the purchase of multiple modes of transportation to the Moon’s surface and cis-lunar space to help establish an understanding of what’s needed to execute on their Moon Base program agenda.",
+      "link": "https://spaceflightnow.com/2026/11/23/nasa-seeks-to-begin-intergalactic-freight-network-with-1-3-billion-block-purchase-of-rockets-orbital-transfer-vehicles/",
+      "source": "Spaceflight Now",
+      "field": "space",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "El Niño Rains Paint the Atacama",
+      "description": "Winter precipitation helped wake dormant seeds in northern Chile, carpeting the desert with what may be the region’s most extensive flowering of the satellite era.",
+      "link": "https://science.nasa.gov/earth/earth-observatory/el-nino-rains-paint-the-atacama/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "Empire State Building Goes Gold for Voyager",
+      "description": "The Empire State Building is seen illuminated in gold to celebrate NASA’s Voyager 1 spacecraft as it was about to pass one light-day away from Earth, a distance reached by no other human-made object, Nov. 17, 2026. The color gold represents the gold-plated copper phonograph record that is flying on Voyager; the Golden Record contains […]",
+      "link": "https://www.nasa.gov/image-article/empire-state-building-goes-gold-for-voyager/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "NASA Launches Nuclear Power Systems Student Contest",
+      "description": "NASA’s Power to Explore Student Challenge kicked off Tuesday, Nov. 17. The science, engineering, technology, and mathematics (STEM) challenge invites kindergarten through 12th grade students in the United States to learn about space nuclear power systems and illustrate how these nuclear “batteries” could help power their lunar exploration vision. Students are also invited to write […]",
+      "link": "https://science.nasa.gov/centers-and-facilities/glenn/nasa-launches-nuclear-power-systems-student-contest/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-17"
     },
     {
       "title": "Gemini Astronaut Photos Inspired Early Earth Observation Program",
@@ -1825,14 +1945,6 @@
       "date": "2026-11-04"
     },
     {
-      "title": "What’s Up: November 2026 Skywatching Tips from NASA",
-      "description": "Meteor Showers, a Spacecraft Milestone, and a Supermoon Catch Taurid and Leonid meteors, spot Mars near Jupiter, celebrate Voyager 1’s light-day milestone, and watch November’s supermoon. Skywatching Highlights Transcript A month of meteor showers … a close pairing of Mars and Jupiter … and a supermoon! That’s What’s Up for November. November offers a buffet […]",
-      "link": "https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-02"
-    },
-    {
       "title": "NASA Invites Media to Northrop Grumman CRS-25 Station Resupply Launch",
       "description": "Media accreditation is open for the next launch to deliver NASA science investigations, supplies, and equipment to the International Space Station. A Northrop Grumman Cygnus XL spacecraft will launch in November to the orbital laboratory on a SpaceX Falcon 9 rocket for NASA. The mission is known as NASA’s Northrop Grumman Commercial Resupply Services 25, […]",
       "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-northrop-grumman-crs-25-station-resupply-launch/",
@@ -1841,180 +1953,12 @@
       "date": "2026-11-02"
     },
     {
-      "title": "TB 26-09 Measured Hammer-Tap Inputs",
-      "description": "For more information, contact Joel W. Sills, Langley Research Center, joel.w.sills@nasa.gov. Download the PDF version An instrumented hammer test does not require an idealized single half-sine waveform. When the complete force and response are measured accurately, crest ripples and separated contacts remain known inputs. Force shape changes excitation, but does not inherently invalidate the record. […]",
-      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-09-measured-hammer-tap-inputs/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-02"
-    },
-    {
-      "title": "Roman Space Telescope's First Images Showcase \"Delightful Bestiary of Galaxies\" and More",
-      "description": "The next best thing to touring the wonders of the universe firsthand is to explore the new sprawling cosmic vistas captured by NASA's Nancy Grace Roman Space Telescope.The mission's new images, seven in total, are the first to be released since the telescope launched into space this past summer. The portraits feature a range of astronomical marvels, including the Orion Nebula, tangled galaxies in the Fornax cluster, the bustling center of our Milky Way Galaxy, and a breathtakingly expansive view of a remote cluster of galaxies known as Abell 3128.\"It's a delightful bestiary of galaxies,\" says ",
-      "link": "https://www.caltech.edu/about/news/roman-space-telescopes-first-images-showcase-delightful-bestiary-of-galaxies-and-more",
-      "source": "Caltech",
-      "field": "space",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "We’re hiring a Communications and Editorial Officer",
-      "description": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
-      "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
-      "source": "Our World in Data",
-      "field": "development",
-      "date": "2026-11-30"
-    },
-    {
-      "title": "World News in Brief: Children killed in Myanmar strike, new violence flares in Mozambique, an Internet affordability milestone",
-      "description": "A school in Myanmar has been hit in an airstrike, with three children reported killed and five others injured, according to UN Children’s Fund UNICEF.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168729",
-      "source": "UN News Development",
-      "field": "development",
-      "date": "2026-11-03"
-    },
-    {
-      "title": "ADB, Indonesia to Accelerate the Shift to Affordable and Sustainable Energy",
-      "description": "ADB has approved the second subprogram of the Affordable and Sustainable Energy Transition Program, supporting Indonesia’s efforts to strengthen energy security and economic resilience while accelerating the shift to cleaner energy.",
-      "link": "https://www.adb.org/news/adb-indonesia-accelerate-shift-affordable-and-sustainable-energy",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "Atmospheric carbon dioxide is rising at almost twice the past decade's average rate amid strong 2026 El Niño",
-      "description": "Carbon dioxide (CO2) has been accumulating in the atmosphere more quickly than usual since May 2026, according to satellite measurements. By September 2026, the monthly rates of CO2 increase had almost doubled compared with the average over the past decade, and it stayed that high in October.The rapid increase in carbon dioxide is mainly driven by changes in the tropics, where this year's El Niño—a naturally occurring climate pattern characterized by warmer-than-normal sea-surface temperatures in the central and eastern tropical Pacific Ocean—has brought heat and low rainfall levels to the tro",
-      "link": "https://www.caltech.edu/about/news/atmospheric-carbon-dioxide-is-rising-at-almost-twice-the-past-decades-average-rate-amid-strong-2026-el-ni%C3%B1o",
+      "title": "Rethinking How to Use AI Tools in Math",
+      "description": "In the midst of a controversy that is upending the math community, Caltech students brought 300 undergraduate and graduate students to campus to ask: How can we do math better in the age of AI?During a 40-hour event that took place November 13–15, dubbed the Mathathon, students, fueled by coffee and energy drinks, worked in teams to tackle not open problems in their field but old ones, some of which were solved decades ago. The goal, according to the Caltech student organizers, was to both heal a fractured community as well as find new ways to deepen human insight using AI technologies rather ",
+      "link": "https://www.caltech.edu/about/news/rethinking-how-to-use-ai-tools-in-math",
       "source": "Caltech",
       "field": "technology",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
-      "description": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
-      "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-06"
-    },
-    {
-      "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
-      "description": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168911",
-      "source": "UN News Development",
-      "field": "development",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
-      "description": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168849",
-      "source": "UN News Development",
-      "field": "development",
-      "date": "2026-11-20"
-    },
-    {
-      "title": "COP31 deadlock persists as countries launch new ‘climate reality check’",
-      "description": "With the clock running down at COP31 in Antalya, countries on Wednesday launched a new global check on whether climate promises are being kept, even as ministers remained deadlocked over some of the summit’s toughest questions: who pays, how fast the world moves away from fossil fuels and whether a greener future can be called “just” if poorer countries cannot afford it.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168833",
-      "source": "UN News Development",
-      "field": "development",
-      "date": "2026-11-18"
-    },
-    {
-      "title": "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce",
-      "description": "Under the partnership, Lam Research Corp. will commit $25M+ over five years to boost chip-making research, AI fab tools, and engineering training at Berkeley. The post Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce appeared first on Berkeley News.",
-      "link": "https://news.berkeley.edu/2026/12/11/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce/",
-      "source": "UC Berkeley",
-      "field": "technology",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
-      "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Lao PDR and Viet Nam to Study Expanding Power Trade with ADB Support",
-      "description": "Lao PDR and Viet Nam have agreed to undertake a joint study, to be supported by ADB, of their power infrastructure, regulations, and commercial arrangements as they seek to expand their cross-border electricity trade.",
-      "link": "https://www.adb.org/news/lao-pdr-and-viet-nam-study-expanding-power-trade-adb-support",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
-      "description": "Initiative offers teachers research-backed guidance on how technology can boost or impair learning",
-      "link": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "John Whelan named VP for human resources",
-      "description": "HR leader with experience at Yale, Indiana, and Baylor will succeed Manuel Cuevas-Trisán",
-      "link": "https://news.harvard.edu/gazette/story/2026/12/john-whelan-named-vp-for-human-resources/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-12-02"
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
-      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "ADB President Meets People’s Republic of China Premier, Marking 40 Years of Partnership",
-      "description": "ADB President Masato Kanda met with Premier Li Qiang and Finance Minister Lan Fo'an in Beijing this week as ADB and the People's Republic of China marked 40 years of partnership. Discussions focused on the achievements of the four-decade partnership and the cooperation underpinning those results, including on knowledge sharing, and ongoing economic reforms under the country's 15th Five-Year Plan.",
-      "link": "https://www.adb.org/news/adb-president-meets-people-republic-china-premier-marking-40-years-partnership",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-26"
-    },
-    {
-      "title": "Harvard-led team receives $12 million in federal funds to advance quantum computing with AI",
-      "description": "Project unites MIT, Cornell, three national labs, tech partners as part of Genesis Mission",
-      "link": "https://news.harvard.edu/gazette/story/2026/11/harvard-led-team-receives-12-million-in-federal-funds-to-advance-quantum-computing-with-ai/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-11-20"
-    },
-    {
-      "title": "ADB Approves Facility to Accelerate Preparation of Sustainable Transport Projects in Tajikistan",
-      "description": "ADB has approved a financing facility for preparing sustainable transport projects in Tajikistan, including an initiative to improve public transport in Dushanbe.",
-      "link": "https://www.adb.org/news/adb-approves-facility-accelerate-preparation-sustainable-transport-projects-tajikistan",
-      "source": "Asian Development Bank",
-      "field": "development",
-      "date": "2026-11-16"
-    },
-    {
-      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "description": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovered that the brain reorganizes itself as users master the technology.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-02"
+      "date": "2026-12-12"
     },
     {
       "title": "A new protocol “purifies” qubits to preserve their fragile states",
@@ -2065,6 +2009,54 @@
       "date": "2026-12-01"
     },
     {
+      "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+      "description": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
+      "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-06"
+    },
+    {
+      "title": "From millet fields to ‘organic districts’: Local action offers hope as global progress stalls",
+      "description": "It started as a savings group of 15 women in India. Today, the Bibifathima Swa Sahaya Sangha supports more than 5,000 farmers across 30 villages, promoting millet-based multicropping, solar-powered processing units and seed banks that conserve more than 250 indigenous varieties.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168911",
+      "source": "UN News Development",
+      "field": "development",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "West Bank: Record settler attacks mar olive harvest as UN urges Israel to protect farmers",
+      "description": "Israeli settlers have carried out more than 400 attacks causing casualties or property damage during this year’s olive harvest in the occupied West Bank – more than in any previous season, UN agencies and humanitarian NGOs said on Friday.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168849",
+      "source": "UN News Development",
+      "field": "development",
+      "date": "2026-11-20"
+    },
+    {
+      "title": "COP31 deadlock persists as countries launch new ‘climate reality check’",
+      "description": "With the clock running down at COP31 in Antalya, countries on Wednesday launched a new global check on whether climate promises are being kept, even as ministers remained deadlocked over some of the summit’s toughest questions: who pays, how fast the world moves away from fossil fuels and whether a greener future can be called “just” if poorer countries cannot afford it.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168833",
+      "source": "UN News Development",
+      "field": "development",
+      "date": "2026-11-18"
+    },
+    {
+      "title": "Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce",
+      "description": "Under the partnership, Lam Research Corp. will commit $25M+ over five years to boost chip-making research, AI fab tools, and engineering training at Berkeley. The post Lam Research, UC Berkeley Engineering expand partnership to support semiconductor innovation and develop future workforce appeared first on Berkeley News.",
+      "link": "https://news.berkeley.edu/2026/12/11/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce/",
+      "source": "UC Berkeley",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-11"
+    },
+    {
       "title": "Physicist Marvin Cohen honored for his theoretical research on new materials",
       "description": "The American Physical Society awarded Cohen its Medal for Exceptional Achievement in Research for developing methods to explain materials’ electronic properties. The post Physicist Marvin Cohen honored for his theoretical research on new materials appeared first on Berkeley News.",
       "link": "https://physics.berkeley.edu/news/marvin-cohen-awarded-aps-medal-exceptional-achievement-research",
@@ -2089,20 +2081,60 @@
       "date": "2026-12-08"
     },
     {
+      "title": "Lao PDR and Viet Nam to Study Expanding Power Trade with ADB Support",
+      "description": "Lao PDR and Viet Nam have agreed to undertake a joint study, to be supported by ADB, of their power infrastructure, regulations, and commercial arrangements as they seek to expand their cross-border electricity trade.",
+      "link": "https://www.adb.org/news/lao-pdr-and-viet-nam-study-expanding-power-trade-adb-support",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Navigating AI in schools is tough. A new Harvard project aims to help.",
+      "description": "Initiative offers teachers research-backed guidance on how technology can boost or impair learning",
+      "link": "https://news.harvard.edu/gazette/story/2026/12/navigating-ai-in-schools-is-tough-a-new-harvard-project-aims-to-help/",
+      "source": "Harvard Gazette",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "ADB President Meets People’s Republic of China Premier, Marking 40 Years of Partnership",
+      "description": "ADB President Masato Kanda met with Premier Li Qiang and Finance Minister Lan Fo'an in Beijing this week as ADB and the People's Republic of China marked 40 years of partnership. Discussions focused on the achievements of the four-decade partnership and the cooperation underpinning those results, including on knowledge sharing, and ongoing economic reforms under the country's 15th Five-Year Plan.",
+      "link": "https://www.adb.org/news/adb-president-meets-people-republic-china-premier-marking-40-years-partnership",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "ADB Approves Facility to Accelerate Preparation of Sustainable Transport Projects in Tajikistan",
+      "description": "ADB has approved a financing facility for preparing sustainable transport projects in Tajikistan, including an initiative to improve public transport in Dushanbe.",
+      "link": "https://www.adb.org/news/adb-approves-facility-accelerate-preparation-sustainable-transport-projects-tajikistan",
+      "source": "Asian Development Bank",
+      "field": "development",
+      "date": "2026-11-16"
+    },
+    {
       "title": "COP31: Cities rise up the climate agenda as leaders face demands for action",
       "description": "From flooded homes to melting Himalayan glaciers, the human cost of climate change took centre stage at COP31 on Thursday, as world leaders turned their attention to protecting cities and vulnerable communities, while activists challenged governments to do more.",
       "link": "https://news.un.org/feed/view/en/story/2026/11/1168792",
       "source": "UN News SDGs",
       "field": "development",
       "date": "2026-11-12"
-    },
-    {
-      "title": "Using spatial AI to create the cities of tomorrow",
-      "description": "College of Environmental Design researchers are harnessing computer vision, neural networks, and computational design to better understand — and improve — our built environment. The post Using spatial AI to create the cities of tomorrow appeared first on Berkeley News.",
-      "link": "https://ced.berkeley.edu/news/spatial-ai-supercharging-research-to-create-the-cities-of-tomorrow",
-      "source": "UC Berkeley",
-      "field": "technology",
-      "date": "2026-12-07"
     },
     {
       "title": "Masato Kanda Begins New Term as ADB President, Pledges Stronger Regional Links",
@@ -2135,22 +2167,6 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-04"
-    },
-    {
-      "title": "The next big weight-loss drug is already raising unexpected safety questions",
-      "description": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market. University of Pennsylvania researchers used AI to analyze nearly 150,000 Reddit posts and comments, uncovering a surprising pattern of reported symptoms that differs from findings in clinical trials.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Live coverage: SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-      "description": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-      "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-      "source": "Spaceflight Now",
-      "field": "space",
-      "date": "2026-12-07"
     },
     {
       "title": "Southeast Asia Needs over $7 Trillion for Infrastructure Through 2040",
