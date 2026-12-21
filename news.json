@@ -1,13 +1,13 @@
 {
   "date": "2026-12-21",
-  "lastUpdated": "2026-12-21T11:28:00.096Z",
+  "lastUpdated": "2026-12-21T20:43:16.306Z",
   "metadata": {
     "version": "3.0",
-    "executionTime": "29.2s",
+    "executionTime": "31.0s",
     "sourcesQueried": 42,
-    "sourcesSuccessful": 29,
-    "totalCandidates": 272,
-    "totalSelected": 271,
+    "sourcesSuccessful": 30,
+    "totalCandidates": 281,
+    "totalSelected": 272,
     "entriesByField": {
       "health": 16,
       "climate": 21,
@@ -15,7 +15,7 @@
       "technology": 66,
       "education": 4,
       "development": 60,
-      "peace": 24,
+      "peace": 25,
       "agriculture": 3,
       "space": 66
     },
@@ -25,7 +25,7 @@
         "changed": 0
       },
       "climate": {
-        "kept": 1,
+        "kept": 0,
         "changed": 0
       },
       "energy": {
@@ -33,7 +33,7 @@
         "changed": 0
       },
       "technology": {
-        "kept": 1,
+        "kept": 8,
         "changed": 0
       },
       "education": {
@@ -53,13 +53,13 @@
         "changed": 0
       },
       "space": {
-        "kept": 0,
+        "kept": 1,
         "changed": 0
       }
     },
     "qualityMetrics": {
-      "highScoreEntries": 45,
-      "topTierSources": 135,
+      "highScoreEntries": 50,
+      "topTierSources": 136,
       "highCredibilitySources": 236
     }
   },
@@ -113,28 +113,12 @@
       "date": "2026-12-10"
     },
     {
-      "title": "New Cancer Therapeutic System Detects and Kills Tumor Cells",
-      "description": "The two leading forms of cancer treatment, chemotherapy and drug-based targeted inhibitors, each have their own limitations. Chemotherapy kills both cancerous and healthy cells. Targeted inhibitors specifically target diseased cells, but they work slowly, giving cancer cells time to evolve to resist their effects.Now, researchers at Caltech have developed a new approach that overcomes both of these limitations. Their engineered protein circuits can sense RAS, the most commonly mutated gene associated with cancer, and quickly kill cells with RAS mutations. In mouse studies, the circuit, which c",
-      "link": "https://www.caltech.edu/about/news/new-cancer-therapeutic-system-detects-and-kills-tumor-cells",
-      "source": "Caltech",
-      "field": "health",
-      "date": "2026-12-11"
-    },
-    {
       "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
       "description": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1168940",
       "source": "UN News Health",
       "field": "health",
       "date": "2026-12-05"
-    },
-    {
-      "title": "Illuminating Brain Tumors Using Acoustic Tools",
-      "description": "Glioblastoma, a common highly malignant brain cancer, is particularly tricky to treat: The tumors often advance quickly, invading brain tissue with tentacle-like growths that make them hard to fully remove, meaning recurrence is all too common, often occurring within months despite aggressive treatment.To gain a better understanding of how they grow and better track them during and after surgery, a Caltech-led team has developed two new methods to visualize glioblastomas using combinations of ultrasound, gas vesicles, and a material they call \"acoustic tumor paint.\"\"Glioblastomas are both toug",
-      "link": "https://www.caltech.edu/about/news/illuminating-brain-tumors-using-acoustic-tools",
-      "source": "Caltech",
-      "field": "health",
-      "date": "2026-12-04"
     },
     {
       "title": "Tiny Robots Deliver Treatments to the Brain",
@@ -167,6 +151,22 @@
       "source": "Polio Eradication",
       "field": "health",
       "date": "2026-11-25"
+    },
+    {
+      "title": "New Cancer Therapeutic System Detects and Kills Tumor Cells",
+      "description": "The two leading forms of cancer treatment, chemotherapy and drug-based targeted inhibitors, each have their own limitations. Chemotherapy kills both cancerous and healthy cells. Targeted inhibitors specifically target diseased cells, but they work slowly, giving cancer cells time to evolve to resist their effects.Now, researchers at Caltech have developed a new approach that overcomes both of these limitations. Their engineered protein circuits can sense RAS, the most commonly mutated gene associated with cancer, and quickly kill cells with RAS mutations. In mouse studies, the circuit, which c",
+      "link": "https://www.caltech.edu/about/news/new-cancer-therapeutic-system-detects-and-kills-tumor-cells",
+      "source": "Caltech",
+      "field": "health",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Illuminating Brain Tumors Using Acoustic Tools",
+      "description": "Glioblastoma, a common highly malignant brain cancer, is particularly tricky to treat: The tumors often advance quickly, invading brain tissue with tentacle-like growths that make them hard to fully remove, meaning recurrence is all too common, often occurring within months despite aggressive treatment.To gain a better understanding of how they grow and better track them during and after surgery, a Caltech-led team has developed two new methods to visualize glioblastomas using combinations of ultrasound, gas vesicles, and a material they call \"acoustic tumor paint.\"\"Glioblastomas are both toug",
+      "link": "https://www.caltech.edu/about/news/illuminating-brain-tumors-using-acoustic-tools",
+      "source": "Caltech",
+      "field": "health",
+      "date": "2026-12-04"
     },
     {
       "title": "How AI is helping to reinforce polio surveillance in Africa",
@@ -217,12 +217,84 @@
       "date": "2026-12-21"
     },
     {
+      "title": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data",
+      "description": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring “Use Cases in the Display and Communication of Complex NOAA Scientific Data”. We had over 200 attendees and featured presentations from six different ProTech Prime vendors and their teams. Please find a copy of their presentations here offsite link. We plan to hold future ProTechnology Innovation Showcases regularly, co",
+      "link": "https://www.noaa.gov/acquisition-grants/protech/news/protechnology-innovation-showcase-from-surface-of-sun-to-depths-of-ocean-use-cases-in-display-and",
+      "source": "NOAA",
+      "field": "climate",
+      "date": "2026-11-23"
+    },
+    {
       "title": "NOAA advances the future of fire detection",
       "description": "NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS",
       "link": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
       "source": "NOAA",
       "field": "climate",
       "date": "2026-12-02"
+    },
+    {
+      "title": "Caltech Launches OCO Science Applications and Partnerships Center",
+      "description": "The Orbiting Carbon Observatory missions (OCO-2 and OCO-3) are the world's most accurate space-based missions for tracking carbon dioxide, identifying where carbon is being emitted and where land and oceans are partially absorbing it from the atmosphere. Caltech has now launched a new initiative, the OCO Science Applications and Partnerships Center, to develop publicly available tools to significantly advance our understanding of Earth's carbon cycle and facilitating data-driven decision making in areas ranging from forestry to agriculture to resilience planning.The data produced by the OCO mi",
+      "link": "https://www.caltech.edu/about/news/caltech-launches-oco-science-applications-and-partnerships-center",
+      "source": "Caltech",
+      "field": "climate",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "COP31: The push to protect warming oceans reaches the negotiating table",
+      "description": "From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into action remains a challenge, with funding gaps persisting and ministers struggling to bridge divisions over fossil fuels and climate finance as negotiations enter their final days.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168824",
+      "source": "UN News Climate",
+      "field": "climate",
+      "date": "2026-11-17"
+    },
+    {
+      "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
+      "description": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic November 24, 2026 A NOAA satellite view of the eye of Hurricane Isaias approaching the U.S. Gulf coast in daytime on October 9, 2026. (Image credit: NOAA Satellites) Download Image The 2026 hurricane season, which officially ends November 30, will be remembered as a year of contrasts between the Atlantic and Pacific, a classic indication of a hurricane season influenced by a very strong El Nino. Below normal activity across the Atlantic basin was offset by above-average activity in the Pacific, includi",
+      "link": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
+      "source": "NOAA",
+      "field": "climate",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "AI gets climate science right – until users push back",
+      "description": "The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168817",
+      "source": "UN News Climate",
+      "field": "climate",
+      "date": "2026-11-16"
+    },
+    {
+      "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
+      "description": "The COP31 climate talks in Antalya, Turkey, have failed to reach agreement on a “pact” that lacked clear references to… The post COP31: Key outcomes agreed at the UN climate talks in Antalya appeared first on Carbon Brief.",
+      "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+      "source": "Carbon Brief",
+      "field": "climate",
+      "date": "2026-11-23"
+    },
+    {
+      "title": "Troubled Waters: Lake Victoria Faces an Ecological Reckoning",
+      "description": "The largest tropical lake on Earth, Africa's Lake Victoria is under enormous strain, with its waters contaminated, fisheries decimated, and shorelines drowning. The losses have spurred renewed calls to protect the lake, which supports more than 45 million people across the region. Read more on E360 →",
+      "link": "https://e360.yale.edu/features/lake-victoria-photo-essay",
+      "source": "Yale E360",
+      "field": "climate",
+      "date": "2026-11-19"
+    },
+    {
+      "title": "From Japan to Rwanda, early warnings are saving lives – but millions remain unprotected",
+      "description": "Early warning systems are saving lives across the globe, but for millions of people the warning never arrives, UN Secretary-General António Guterres said on Wednesday, urging the world to protect every person on Earth by the end of 2027.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168787",
+      "source": "UN News Climate",
+      "field": "climate",
+      "date": "2026-11-11"
+    },
+    {
+      "title": "COP31 opens in Antalya: Can climate promises finally deliver results?",
+      "description": "Nearly 200 countries have arrived on Türkiye's Mediterranean coast for a climate summit with a different ambition: fewer grand declarations and more concrete decisions. With a powerful El Niño threatening to worsen extreme weather, negotiators face difficult questions over climate finance, clean energy and how to protect communities already living with the consequences of climate change.",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168763",
+      "source": "UN News Climate",
+      "field": "climate",
+      "date": "2026-11-09"
     },
     {
       "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
@@ -247,78 +319,6 @@
       "source": "Yale E360",
       "field": "climate",
       "date": "2026-12-01"
-    },
-    {
-      "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
-      "description": "The COP31 climate talks in Antalya, Turkey, have failed to reach agreement on a “pact” that lacked clear references to… The post COP31: Key outcomes agreed at the UN climate talks in Antalya appeared first on Carbon Brief.",
-      "link": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
-      "source": "Carbon Brief",
-      "field": "climate",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "Troubled Waters: Lake Victoria Faces an Ecological Reckoning",
-      "description": "The largest tropical lake on Earth, Africa's Lake Victoria is under enormous strain, with its waters contaminated, fisheries decimated, and shorelines drowning. The losses have spurred renewed calls to protect the lake, which supports more than 45 million people across the region. Read more on E360 →",
-      "link": "https://e360.yale.edu/features/lake-victoria-photo-essay",
-      "source": "Yale E360",
-      "field": "climate",
-      "date": "2026-11-19"
-    },
-    {
-      "title": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data",
-      "description": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring “Use Cases in the Display and Communication of Complex NOAA Scientific Data”. We had over 200 attendees and featured presentations from six different ProTech Prime vendors and their teams. Please find a copy of their presentations here offsite link. We plan to hold future ProTechnology Innovation Showcases regularly, co",
-      "link": "https://www.noaa.gov/acquisition-grants/protech/news/protechnology-innovation-showcase-from-surface-of-sun-to-depths-of-ocean-use-cases-in-display-and",
-      "source": "NOAA",
-      "field": "climate",
-      "date": "2026-11-23"
-    },
-    {
-      "title": "Caltech Launches OCO Science Applications and Partnerships Center",
-      "description": "The Orbiting Carbon Observatory missions (OCO-2 and OCO-3) are the world's most accurate space-based missions for tracking carbon dioxide, identifying where carbon is being emitted and where land and oceans are partially absorbing it from the atmosphere. Caltech has now launched a new initiative, the OCO Science Applications and Partnerships Center, to develop publicly available tools to significantly advance our understanding of Earth's carbon cycle and facilitating data-driven decision making in areas ranging from forestry to agriculture to resilience planning.The data produced by the OCO mi",
-      "link": "https://www.caltech.edu/about/news/caltech-launches-oco-science-applications-and-partnerships-center",
-      "source": "Caltech",
-      "field": "climate",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
-      "description": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic November 24, 2026 A NOAA satellite view of the eye of Hurricane Isaias approaching the U.S. Gulf coast in daytime on October 9, 2026. (Image credit: NOAA Satellites) Download Image The 2026 hurricane season, which officially ends November 30, will be remembered as a year of contrasts between the Atlantic and Pacific, a classic indication of a hurricane season influenced by a very strong El Nino. Below normal activity across the Atlantic basin was offset by above-average activity in the Pacific, includi",
-      "link": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
-      "source": "NOAA",
-      "field": "climate",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "COP31: The push to protect warming oceans reaches the negotiating table",
-      "description": "From identifying marine life with a cup of seawater to drawing on Indigenous knowledge to prevent wildfires, scientists and communities showcased both cutting-edge and time-tested ways to protect nature at COP31 on Tuesday. Yet turning innovation into action remains a challenge, with funding gaps persisting and ministers struggling to bridge divisions over fossil fuels and climate finance as negotiations enter their final days.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168824",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-11-17"
-    },
-    {
-      "title": "AI gets climate science right – until users push back",
-      "description": "The best AI models answer most climate science questions correctly, but they often abandon established facts as soon as a user disagrees, according to a new report co-authored by the UN.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168817",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-11-16"
-    },
-    {
-      "title": "COP31 opens in Antalya: Can climate promises finally deliver results?",
-      "description": "Nearly 200 countries have arrived on Türkiye's Mediterranean coast for a climate summit with a different ambition: fewer grand declarations and more concrete decisions. With a powerful El Niño threatening to worsen extreme weather, negotiators face difficult questions over climate finance, clean energy and how to protect communities already living with the consequences of climate change.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168763",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-11-09"
-    },
-    {
-      "title": "From Japan to Rwanda, early warnings are saving lives – but millions remain unprotected",
-      "description": "Early warning systems are saving lives across the globe, but for millions of people the warning never arrives, UN Secretary-General António Guterres said on Wednesday, urging the world to protect every person on Earth by the end of 2027.",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168787",
-      "source": "UN News Climate",
-      "field": "climate",
-      "date": "2026-11-11"
     },
     {
       "title": "ADB Broadens Investor Support for Biodiversity and Nature Finance",
@@ -417,14 +417,6 @@
       "date": "2026-12-07"
     },
     {
-      "title": "ADB to Support Power Interconnection Masterplan for Brunei Darussalam, Indonesia, Malaysia, and the Philippines",
-      "description": "ADB will help develop a new electricity transmission interconnection masterplan to enhance power reliability, stability, and security among four members of the Association of Southeast Asian Nations (ASEAN)—Brunei Darussalam, Indonesia, Malaysia, and the Philippines—following endorsement by senior government officials today.",
-      "link": "https://www.adb.org/news/adb-support-power-interconnection-masterplan-brunei-indonesia-malaysia-philippines",
-      "source": "Asian Development Bank",
-      "field": "energy",
-      "date": "2026-11-25"
-    },
-    {
       "title": "ADB, Bangladesh Expand Partnership to Develop 1,000 MW of Solar and Battery Storage",
       "description": "ADB has announced it will provide transaction advisory services for five additional solar and battery energy storage projects in Bangladesh, expanding a program that will reach more than 1,000 megawatts (MW) of combined capacity.",
       "link": "https://www.adb.org/news/adb-bangladesh-expand-partnership-develop-1000-mw-solar-and-battery-storage",
@@ -449,6 +441,14 @@
       "date": "2026-12-18"
     },
     {
+      "title": "ADB to Support Power Interconnection Masterplan for Brunei Darussalam, Indonesia, Malaysia, and the Philippines",
+      "description": "ADB will help develop a new electricity transmission interconnection masterplan to enhance power reliability, stability, and security among four members of the Association of Southeast Asian Nations (ASEAN)—Brunei Darussalam, Indonesia, Malaysia, and the Philippines—following endorsement by senior government officials today.",
+      "link": "https://www.adb.org/news/adb-support-power-interconnection-masterplan-brunei-indonesia-malaysia-philippines",
+      "source": "Asian Development Bank",
+      "field": "energy",
+      "date": "2026-11-25"
+    },
+    {
       "title": "Caltech Charts New Frontiers in AI-Enabled Discovery",
       "description": "Used responsibly, AI has the power to accelerate and even transform scientific discovery—empowering curiosity-driven research and enabling advances at a pace and scale not previously thought possible. Caltech, a pioneer in paradigm-shifting inquiry and bold innovation—and in the development of AI itself—is now launching an Institute-wide effort to capitalize on advances in AI to expand the scope and ambition of scientific discovery for the greater good.Caltech President Ray Jayawardhana announced the new effort, the Caltech AI Discovery Initiative, in a message to Caltech faculty and JPL staff",
       "link": "https://www.caltech.edu/about/news/caltech-charts-new-frontiers-in-ai-enabled-discovery",
@@ -457,60 +457,28 @@
       "date": "2026-12-16"
     },
     {
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "description": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone, which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of global DRAM revenue, according to Counterpoint Research. And it’s not just DRAM. Wuhan-based Yangtze Memor",
+      "link": "https://spectrum.ieee.org/chinese-memory-industry",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "description": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn behind the ear capture sound, which processors convert into signals sent to electrodes inside the cochlea—a spiral-shaped structure in the inner ear. The electrodes bypass damaged sensory cells in the cochlea and directly stimulate the auditory nerve. But the external hardware is e",
+      "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-21"
+    },
+    {
       "title": "Quantum computers made of superconducting qubits reach milestone",
       "description": "But once-favored approach may still be overtaken by a fast-improving rival technology",
       "link": "https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone",
       "source": "Science",
       "field": "technology",
       "date": "2026-12-04"
-    },
-    {
-      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
-      "description": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the co",
-      "link": "https://spectrum.ieee.org/erector-set-inventor",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Science’s 2026 Breakthrough of the Year: AI transforms math",
-      "description": "Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
-      "link": "https://www.science.org/content/article/breakthrough-2026",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "OpenAI Foundation emerges as a major funder of biomedical research",
-      "description": "With an estimated $160 billion in assets, the new philanthropy announces $200 million in grants for TB and newborn mortality",
-      "link": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Scientists scramble to track lead plume from planned U.S. Army blast",
-      "description": "Unprecedented detonation of lead azide munitions could spread hazardous dust over more than 60 kilometers",
-      "link": "https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast",
-      "source": "Science",
-      "field": "technology",
-      "date": "2026-11-25"
-    },
-    {
-      "title": "Using computational materials science to engineer higher-burnup fuels",
-      "description": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
-      "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-15"
     },
     {
       "title": "The Ups and Downs of Robot Sounds",
@@ -529,6 +497,78 @@
       "date": "2026-12-02"
     },
     {
+      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+      "description": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the co",
+      "link": "https://spectrum.ieee.org/erector-set-inventor",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Science’s 2026 Breakthrough of the Year: AI transforms math",
+      "description": "Large language models dispatched some of the field’s grandest problems, leaving mathematicians amazed—and concerned",
+      "link": "https://www.science.org/content/article/breakthrough-2026",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+      "description": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them. To address the challenge, IEEE held its first virtual Global Career Fair on 23 and 24 September. The IEEE Industry Engagement Committee (IEC) organized it with support from the IEEE Technical Activities Board. The event built on IEEE’s popular regional vir",
+      "link": "https://spectrum.ieee.org/career",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "ADB, Republic of Korea Establish $20 Million Fund to Expand AI Across Asia and the Pacific",
+      "description": "ADB and the Republic of Korea have signed an agreement establishing a $20 million fund to help Asia and the Pacific use artificial intelligence (AI) to improve health care, education, agriculture, and public services, while managing the risks the technology poses.",
+      "link": "https://www.adb.org/news/adb-republic-korea-establish-20-million-fund-expand-ai-across-asia-and-pacific",
+      "source": "Asian Development Bank",
+      "field": "technology",
+      "date": "2026-11-13"
+    },
+    {
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "description": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the Californi",
+      "link": "https://spectrum.ieee.org/california-deepfake-law",
+      "source": "IEEE Spectrum",
+      "field": "technology",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
+      "description": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-12"
+    },
+    {
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "description": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "source": "ScienceDaily Tech",
+      "field": "technology",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "OpenAI Foundation emerges as a major funder of biomedical research",
+      "description": "With an estimated $160 billion in assets, the new philanthropy announces $200 million in grants for TB and newborn mortality",
+      "link": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Scientists scramble to track lead plume from planned U.S. Army blast",
+      "description": "Unprecedented detonation of lead azide munitions could spread hazardous dust over more than 60 kilometers",
+      "link": "https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast",
+      "source": "Science",
+      "field": "technology",
+      "date": "2026-11-25"
+    },
+    {
       "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
       "description": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169032",
@@ -543,6 +583,14 @@
       "source": "Caltech",
       "field": "technology",
       "date": "2026-12-18"
+    },
+    {
+      "title": "Using computational materials science to engineer higher-burnup fuels",
+      "description": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
+      "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-15"
     },
     {
       "title": "The six worst technologies of 2026",
@@ -561,12 +609,12 @@
       "date": "2026-12-18"
     },
     {
-      "title": "ADB, Republic of Korea Establish $20 Million Fund to Expand AI Across Asia and the Pacific",
-      "description": "ADB and the Republic of Korea have signed an agreement establishing a $20 million fund to help Asia and the Pacific use artificial intelligence (AI) to improve health care, education, agriculture, and public services, while managing the risks the technology poses.",
-      "link": "https://www.adb.org/news/adb-republic-korea-establish-20-million-fund-expand-ai-across-asia-and-pacific",
-      "source": "Asian Development Bank",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
       "field": "technology",
-      "date": "2026-11-13"
+      "date": "2026-12-17"
     },
     {
       "title": "Engineers create revolutionary new sound technology that could transform music",
@@ -753,54 +801,6 @@
       "date": "2026-12-10"
     },
     {
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "description": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-      "description": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
-      "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-09"
-    },
-    {
-      "title": "What does it mean to be a scientist in a world with AI?",
-      "description": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-07"
-    },
-    {
-      "title": "Balancing performance while transforming as an integrated power business",
-      "description": "At MIT, Equinor U.S. SVP Molly Morris outlined how the company leverages operational expertise to become a broader energy company and continue to evolve within the energy market.",
-      "link": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "New study improves error correction in quantum systems",
-      "description": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
-      "link": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "J-PAL North America launches Medicaid Learning Lab to help state agencies test, learn, and improve health care delivery",
-      "description": "The lab will support four state Medicaid agencies in building capacity to use evidence in their decision-making.",
-      "link": "https://news.mit.edu/2026/j-pal-north-america-launches-medicaid-learning-lab-1123",
-      "source": "MIT News",
-      "field": "technology",
-      "date": "2026-11-23"
-    },
-    {
       "title": "School of Social Welfare receives $10 million anonymous gift to elevate social work education",
       "description": "Endowed funds will provide discretionary support beginning in fall 2027 to transform practicum education, enrich core curriculum and advance skill-based training. The post School of Social Welfare receives $10 million anonymous gift to elevate social work education appeared first on Berkeley News.",
       "link": "https://news.berkeley.edu/2026/11/18/school-of-social-welfare-receives-10-million-anonymous-gift-to-elevate-social-work-education/",
@@ -855,6 +855,14 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-10"
+    },
+    {
+      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
+      "source": "UN News SDGs",
+      "field": "development",
+      "date": "2026-12-08"
     },
     {
       "title": "ADB, Kashf Foundation Sign Deal to Strengthen Women’s Financial Inclusion and Resilience in Pakistan",
@@ -1081,12 +1089,12 @@
       "date": "2026-12-11"
     },
     {
-      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-      "description": "The first ever United Nations Youth Townhall kicked off on Tuesday in Heidelberg, Germany, with more than 1,300 youth and leaders from the UN, academia and the private sector from over 180 countries gathering to take action on the world’s most pressing issues.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1168955",
-      "source": "UN News SDGs",
+      "title": "Tracking data on cyberattacks and security vulnerabilities",
+      "description": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
+      "link": "https://ourworldindata.org/cyberattacks",
+      "source": "Our World in Data",
       "field": "development",
-      "date": "2026-12-08"
+      "date": "2026-12-14"
     },
     {
       "title": "ADB Launches New Country Partnership Strategy for the People’s Republic of China",
@@ -1127,14 +1135,6 @@
       "source": "Asian Development Bank",
       "field": "development",
       "date": "2026-11-17"
-    },
-    {
-      "title": "Tracking data on cyberattacks and security vulnerabilities",
-      "description": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
-      "link": "https://ourworldindata.org/cyberattacks",
-      "source": "Our World in Data",
-      "field": "development",
-      "date": "2026-12-14"
     },
     {
       "title": "ADB Approves $92.1 Million Loan to Improve Urban Infrastructure and Services in Nagaland, India",
@@ -1193,12 +1193,20 @@
       "date": "2026-11-24"
     },
     {
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "description": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "title": "Will AI revolutionise discovery?",
+      "description": "AI has already moved beyond being a mere tool and is already starting to transform the ways discoveries are made. How far can AI take us? Panellists Martin Hairer, John Jumper (Nobel Prize in Chemistry 2024), Danica Kragic and David MacMillan (Nobel Prize in Chemistry 2021) come together in a discussion moderated by Adam Smith. […] The post Will AI revolutionise discovery? appeared first on NobelPrize.org.",
+      "link": "https://www.nobelprize.org/will-ai-revolutionise-discovery/",
+      "source": "Nobel Prize",
+      "field": "peace",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "description": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
       "source": "UN Peace & Security",
       "field": "peace",
-      "date": "2026-12-18"
+      "date": "2026-12-20"
     },
     {
       "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
@@ -1209,6 +1217,22 @@
       "date": "2026-12-17"
     },
     {
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "description": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "description": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-12-18"
+    },
+    {
       "title": "Security Council LIVE: How do we make peace last?",
       "description": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
@@ -1217,25 +1241,9 @@
       "date": "2026-12-16"
     },
     {
-      "title": "Will AI revolutionise discovery?",
-      "description": "AI has already moved beyond being a mere tool and is already starting to transform the ways discoveries are made. How far can AI take us? Panellists Martin Hairer, John Jumper (Nobel Prize in Chemistry 2024), Danica Kragic and David MacMillan (Nobel Prize in Chemistry 2021) come together in a discussion moderated by Adam Smith. […] The post Will AI revolutionise discovery? appeared first on NobelPrize.org.",
-      "link": "https://www.nobelprize.org/will-ai-revolutionise-discovery/",
-      "source": "Nobel Prize",
-      "field": "peace",
-      "date": "2026-12-21"
-    },
-    {
       "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
       "description": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
       "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-      "description": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169008",
       "source": "UN Peace & Security",
       "field": "peace",
       "date": "2026-12-15"
@@ -1247,6 +1255,22 @@
       "source": "UN Peace & Security",
       "field": "peace",
       "date": "2026-12-07"
+    },
+    {
+      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
+      "description": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record levels of conflict. The Security Council on Tuesday is weighing these changes, with UN chief António Guterres telling ambassadors, “killer robots must have no place in our future.”",
+      "link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
+      "source": "UN Peace & Security",
+      "field": "peace",
+      "date": "2026-11-24"
+    },
+    {
+      "title": "All Nobel Prizes 2026",
+      "description": "This lesson covers all the 2026 Nobel Prizes – from molecular mirror images and groundbreaking brain research to international law and literature inspired by ancient Greece. This is a ready to use Nobel Prize lesson on all the 2026 Nobel Prizes. The lesson is designed to take 45 minutes and includes a slideshow with a […] The post All Nobel Prizes 2026 appeared first on NobelPrize.org.",
+      "link": "https://www.nobelprize.org/educational/nobel-prize-lessons/all-prizes-2026/",
+      "source": "Nobel Prize",
+      "field": "peace",
+      "date": "2026-11-26"
     },
     {
       "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
@@ -1295,22 +1319,6 @@
       "source": "UN Peace & Security",
       "field": "peace",
       "date": "2026-11-30"
-    },
-    {
-      "title": "Security Council LIVE: Can conflict resolution keep pace as AI and drones reshape war?",
-      "description": "When the UN was founded in 1945, computers, the internet and satellites were the stuff of science fiction. Today, artificial intelligence (AI) is already assisting in targeting, drones are reshaping warfare and disinformation is spreading in unprecedented ways, fuelling record levels of conflict. The Security Council on Tuesday is weighing these changes, with UN chief António Guterres telling ambassadors, “killer robots must have no place in our future.”",
-      "link": "https://news.un.org/feed/view/en/story/2026/11/1168866",
-      "source": "UN Peace & Security",
-      "field": "peace",
-      "date": "2026-11-24"
-    },
-    {
-      "title": "All Nobel Prizes 2026",
-      "description": "This lesson covers all the 2026 Nobel Prizes – from molecular mirror images and groundbreaking brain research to international law and literature inspired by ancient Greece. This is a ready to use Nobel Prize lesson on all the 2026 Nobel Prizes. The lesson is designed to take 45 minutes and includes a slideshow with a […] The post All Nobel Prizes 2026 appeared first on NobelPrize.org.",
-      "link": "https://www.nobelprize.org/educational/nobel-prize-lessons/all-prizes-2026/",
-      "source": "Nobel Prize",
-      "field": "peace",
-      "date": "2026-11-26"
     },
     {
       "title": "16 Days of Activism: UNHCR warns over deep funding cuts to vital protection work",
@@ -1401,9 +1409,33 @@
       "date": "2026-11-11"
     },
     {
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "description": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-21"
+    },
+    {
       "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
       "description": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
       "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "description": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "description": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. […]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
       "source": "NASA",
       "field": "space",
       "date": "2026-12-18"
@@ -1423,22 +1455,6 @@
       "source": "NASA",
       "field": "space",
       "date": "2026-11-27"
-    },
-    {
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "description": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-18"
-    },
-    {
-      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-      "description": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. […]",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-18"
     },
     {
       "title": "After eight years in space, two spacecraft make history at Mercury",
@@ -1609,6 +1625,38 @@
       "date": "2026-12-01"
     },
     {
+      "title": "I Am Artemis: Patricia Ortiz",
+      "description": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
+      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
+      "description": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
+      "description": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE […]",
+      "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
+      "source": "NASA",
+      "field": "space",
+      "date": "2026-11-25"
+    },
+    {
       "title": "Eruption Extends Iwo Jima’s Beach",
       "description": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
       "link": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
@@ -1713,6 +1761,54 @@
       "date": "2026-12-08"
     },
     {
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "description": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "description": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "description": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+      "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Balancing performance while transforming as an integrated power business",
+      "description": "At MIT, Equinor U.S. SVP Molly Morris outlined how the company leverages operational expertise to become a broader energy company and continue to evolve within the energy market.",
+      "link": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "New study improves error correction in quantum systems",
+      "description": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+      "link": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "J-PAL North America launches Medicaid Learning Lab to help state agencies test, learn, and improve health care delivery",
+      "description": "The lab will support four state Medicaid agencies in building capacity to use evidence in their decision-making.",
+      "link": "https://news.mit.edu/2026/j-pal-north-america-launches-medicaid-learning-lab-1123",
+      "source": "MIT News",
+      "field": "technology",
+      "date": "2026-11-23"
+    },
+    {
       "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
       "description": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
       "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
@@ -1751,54 +1847,6 @@
       "source": "NASA",
       "field": "space",
       "date": "2026-12-03"
-    },
-    {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "description": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes. Starting in January 2027, the Californi",
-      "link": "https://spectrum.ieee.org/california-deepfake-law",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-12-19"
-    },
-    {
-      "title": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-      "description": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus had more abundant water, potentially even on its surface.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-      "source": "ScienceDaily Tech",
-      "field": "technology",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "I Am Artemis: Patricia Ortiz",
-      "description": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight […]",
-      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-12-03"
-    },
-    {
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-29"
-    },
-    {
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "description": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion […]",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-      "description": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE […]",
-      "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-25"
     },
     {
       "title": "NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space",
@@ -1953,14 +2001,6 @@
       "date": "2026-11-12"
     },
     {
-      "title": "NASA Advanced Mid-Power Electric Rocket Challenge",
-      "description": "Mid-power (3-7 kW) Hall effect thruster systems have been identified by government and industry stakeholders as critical capabilities for satellite, defense, and exploration missions. Given the need for this capability, NASA is launching the Advanced Mid-Power Electric Rocket (AMPERE) Challenge. The NASA AMPERE Challenge invites U.S. commercial companies to develop and demonstrate mid-power Hall effect […]",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nasa-advanced-mid-power-electric-rocket-challenge/",
-      "source": "NASA",
-      "field": "space",
-      "date": "2026-11-09"
-    },
-    {
       "title": "Caltech Alum Joseph Kim Named Marshall Scholar",
       "description": "From a neuroscience lab to NPR's airwaves to the pages of Scientific American, Caltech alum Joseph Kim (BS '24) has worked to connect science and the public. Now, as a 2027 Marshall Scholar, he'll study math and global policy at the University of Oxford, focusing on how both can accelerate medical research to bring new medicines to patients.Funded primarily by the British government, the Marshall Scholarship supports up to three years of graduate study at any university in the United Kingdom. For candidates to be considered, their application must be endorsed by their academic institution, val",
       "link": "https://www.caltech.edu/about/news/caltech-alum-joseph-kim-named-marshall-scholar",
@@ -2025,6 +2065,14 @@
       "date": "2026-12-09"
     },
     {
+      "title": "We’re hiring a Communications and Editorial Officer",
+      "description": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
+      "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
+      "source": "Our World in Data",
+      "field": "development",
+      "date": "2026-11-30"
+    },
+    {
       "title": "Caltech Names the Bridget and William Coughran Department of Computing + Mathematical Sciences",
       "description": "Silicon Valley executive, investor, and mentor Dr. William \"Bill\" Coughran (BS, MS '75; DAA '24) and his wife Bridget Coughran have committed $67.5 million to Caltech to endow and name the Bridget and William Coughran Department of Computing + Mathematical Sciences (CMS). The gift will provide significant annual funding to support faculty, researchers, and students pursuing new research frontiers and investigating the most challenging, fundamental problems in computation and information. It will also establish an endowment to sustain the department in perpetuity.\"We are approaching a future in",
       "link": "https://www.caltech.edu/about/news/caltech-names-the-bridget-and-william-coughran-department-of-computing-mathematical-sciences",
@@ -2073,22 +2121,6 @@
       "date": "2026-12-10"
     },
     {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-01"
-    },
-    {
-      "title": "We’re hiring a Communications and Editorial Officer",
-      "description": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
-      "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
-      "source": "Our World in Data",
-      "field": "development",
-      "date": "2026-11-30"
-    },
-    {
       "title": "ADB Approves $52.2 Million Loan to Expand Quality Health Care in Cambodia",
       "description": "ADB has approved a $52.2 million concessional loan to support Cambodia’s efforts to expand inclusive, reliable, and quality hospital services in six provinces. The project will strengthen health care and security for poor and vulnerable communities and enhance preparedness for floods and other extreme weather events.",
       "link": "https://www.adb.org/news/adb-approves-52-2-million-loan-expand-quality-health-care-cambodia",
@@ -2135,30 +2167,6 @@
       "source": "UN News Development",
       "field": "development",
       "date": "2026-11-18"
-    },
-    {
-      "title": "GLP-1s found to boost opioid-use disorder drug",
-      "description": "MGH, Med School researchers say use of treatments together reduces ER visits, hospital admissions",
-      "link": "https://news.harvard.edu/gazette/story/2026/12/glp-1s-found-to-boost-opioid-use-disorder-drug/",
-      "source": "Harvard Gazette",
-      "field": "technology",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review",
-      "field": "technology",
-      "date": "2026-12-16"
-    },
-    {
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-      "description": "This article is brought to you by TARSBOT. For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial deployment requires a different kind of foundation model — one trained for the physical world, not only ",
-      "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "source": "IEEE Spectrum",
-      "field": "technology",
-      "date": "2026-12-15"
     },
     {
       "title": "Lao PDR and Viet Nam to Study Expanding Power Trade with ADB Support",
